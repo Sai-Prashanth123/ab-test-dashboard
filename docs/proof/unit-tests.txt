@@ -1,0 +1,76 @@
+
+ RUN  v5.1.2 <project>
+
+ ✓ tests/loadData.test.ts > CSV parsing > quoted fields, escaped quotes, CRLF 4ms
+ ✓ tests/loadData.test.ts > CSV parsing > skips blank lines but keeps true line numbers 1ms
+ ✓ tests/loadData.test.ts > CSV parsing > numbers and dates 1ms
+ ✓ tests/loadData.test.ts > normalisation > "Control", "control " and " CONTROL" are the same variant 3ms
+ ✓ tests/loadData.test.ts > normalisation > header aliases and case are mapped 2ms
+ ✓ tests/loadData.test.ts > validation: never silently drop rows > counts dropped rows 1ms
+ ✓ tests/loadData.test.ts > validation: never silently drop rows > reports which row and why 1ms
+ ✓ tests/loadData.test.ts > validation: never silently drop rows > missing required column is fatal with a clear message 1ms
+ ✓ tests/loadData.test.ts > validation: never silently drop rows > duplicate variant+date is summed and flagged 1ms
+ ✓ tests/loadData.test.ts > validation: never silently drop rows > non-integer counts are rejected 1ms
+ ✓ tests/loadData.test.ts > JSON and empty files > array of objects 1ms
+ ✓ tests/loadData.test.ts > JSON and empty files > { rows: [...] } wrapper 1ms
+ ✓ tests/loadData.test.ts > JSON and empty files > invalid JSON / empty file give a fatal message 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(0) ≈ 0.5 4ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(1.96) ≈ 0.975 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(-1.96) ≈ 0.025 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(1) ≈ 0.8413 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(-1) ≈ 0.1587 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(1.645) ≈ 0.95 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(2.576) ≈ 0.995 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > Φ(3) ≈ 0.99865 0ms
+ ✓ tests/stats.test.ts > normal CDF (checked against standard normal tables) > erf is odd and bounded 1ms
+ ✓ tests/stats.test.ts > lift > (variant - control) / control 1ms
+ ✓ tests/stats.test.ts > lift > null when control is 0 or null 0ms
+ ✓ tests/stats.test.ts > lift > negative baseline: increase is still a positive lift 0ms
+ ✓ tests/stats.test.ts > lift > verdict respects higherIsBetter 0ms
+ ✓ tests/stats.test.ts > two-proportion z-test > textbook example: 200/1000 vs 250/1000 1ms
+ ✓ tests/stats.test.ts > two-proportion z-test > fixture: 50/1000 vs 60/1000 is not significant 0ms
+ ✓ tests/stats.test.ts > two-proportion z-test > sign of z follows the direction of the change 0ms
+ ✓ tests/stats.test.ts > two-proportion z-test > z = 1.96 boundary gives p ≈ 0.05 0ms
+ ✓ tests/stats.test.ts > two-proportion z-test > "Not enough data" below 100 visitors or 5 orders 0ms
+ ✓ tests/stats.test.ts > two-proportion z-test > no NaN when every visitor converted 0ms
+ ✓ tests/stats.test.ts > bestIndices > max / min by direction, ties included, nulls ignored 3ms
+ ✓ tests/stats.test.ts > bestIndices > nothing highlighted with fewer than 2 values or all equal 0ms
+ ✓ tests/metrics.test.ts > aggregation > loads every fixture row with no issues 5ms
+ ✓ tests/metrics.test.ts > aggregation > sums each variant across days 2ms
+ ✓ tests/metrics.test.ts > aggregation > computes conversion rate from sums, not the mean of daily ratios 1ms
+ ✓ tests/metrics.test.ts > aggregation > control first, then order of appearance 1ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > covers every registry metric 1ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > visitors 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > orders 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > conversion_rate 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > revenue 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > aov 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > revenue_per_visitor 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > refund_rate 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > net_revenue 0ms
+ ✓ tests/metrics.test.ts > every default metric matches the hand calculation > net_revenue_per_visitor 0ms
+ ✓ tests/metrics.test.ts > division by zero > safeDiv returns null, never NaN or Infinity 0ms
+ ✓ tests/metrics.test.ts > division by zero > ratio metrics are null for a variant with zero visitors and orders 0ms
+ ✓ tests/metrics.test.ts > division by zero > no metric returns NaN or Infinity for an all-zero variant 0ms
+ ✓ tests/metrics.test.ts > division by zero > metrics needing an absent column are null, not 0 1ms
+ ✓ tests/metrics.test.ts > comparison table > baseline column first, no lift for baseline 0ms
+ ✓ tests/metrics.test.ts > comparison table > lifts match hand calculations 0ms
+ ✓ tests/metrics.test.ts > comparison table > verdicts respect higherIsBetter (refund rate down = better) 0ms
+ ✓ tests/metrics.test.ts > comparison table > best value: max when higher is better, min when lower is better 0ms
+ ✓ tests/metrics.test.ts > comparison table > ties are not highlighted 0ms
+ ✓ tests/metrics.test.ts > comparison table > switching the baseline flips the lift sign 0ms
+ ✓ tests/metrics.test.ts > comparison table > significance only on the conversion-rate row 0ms
+ ✓ tests/metrics.test.ts > comparison table > single-variant data: no lift, no best, no significance 1ms
+ ✓ tests/metrics.test.ts > comparison table > date range filter is inclusive on both ends 1ms
+ ✓ tests/format.test.ts > formatter > percent: fraction shown as percent (0.034 -> 3.40%) 5ms
+ ✓ tests/format.test.ts > formatter > currency, integer, decimal 2ms
+ ✓ tests/format.test.ts > formatter > null / NaN / Infinity render as —, never 0 1ms
+ ✓ tests/format.test.ts > formatter > real zero still shows as zero 1ms
+ ✓ tests/format.test.ts > formatter > lift is signed 1ms
+ ✓ tests/format.test.ts > formatter > p-value 0ms
+
+ Test Files  4 passed (4)
+      Tests  67 passed (67)
+   Start at  00:19:02
+   Duration  622ms (import 53%, transform 17%, tests 16%, worker 14%)
+

@@ -1,0 +1,11 @@
+100,000-row CSV (5.4 MB, 5 variants, 20,000 dates) loaded in the production build
+(vite preview, Chrome, http://localhost:4173/?file=large.csv), measured with performance marks:
+
+parse + validate (Web Worker, off the main thread)   902 ms
+main-thread long tasks while the result arrives      223 ms, 97 ms
+change baseline (aggregate + table + render)          49 ms
+change date range (re-aggregate + render)             53 ms
+trend chart                                           9,042 days in range -> 51-day buckets, 28 SVG nodes
+validation summary                                    100,000 read / 100,000 used / 0 dropped
+
+The UI stays responsive during parsing ("Loading data…" is shown; no frozen frame longer than 223 ms).

@@ -1,0 +1,1175 @@
+
+=== demo-data.csv  range: start .. end ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=55231                  independent=55231
+PASS  visitors / variant_a                                       app=60379                  independent=60379
+PASS  visitors / variant_a lift vs control                       app=0.09320852419836687    independent=0.09320852419836687
+PASS  visitors / variant_b                                       app=59496                  independent=59496
+PASS  visitors / variant_b lift vs control                       app=0.07722112581702305    independent=0.07722112581702305
+PASS  visitors / variant_c                                       app=56125                  independent=56125
+PASS  visitors / variant_c lift vs control                       app=0.016186561894588183   independent=0.016186561894588183
+PASS  orders / control                                           app=1387                   independent=1387
+PASS  orders / variant_a                                         app=1815                   independent=1815
+PASS  orders / variant_a lift vs control                         app=0.30857966834895456    independent=0.30857966834895456
+PASS  orders / variant_b                                         app=1421                   independent=1421
+PASS  orders / variant_b lift vs control                         app=0.024513338139870222   independent=0.024513338139870222
+PASS  orders / variant_c                                         app=1347                   independent=1347
+PASS  orders / variant_c lift vs control                         app=-0.02883922134102379   independent=-0.02883922134102379
+PASS  conversion_rate / control                                  app=0.025112708442722384   independent=0.025112708442722384
+PASS  conversion_rate / variant_a                                app=0.03006012024048096    independent=0.03006012024048096
+PASS  conversion_rate / variant_a lift vs control                app=0.1970082919985609     independent=0.1970082919985609
+PASS  conversion_rate / variant_a p-value                        app=3.054862234286304e-7   independent=3.0494527836211205e-7
+PASS  conversion_rate / variant_b                                app=0.023883958585451122   independent=0.023883958585451122
+PASS  conversion_rate / variant_b lift vs control                app=-0.048929404013661915  independent=-0.048929404013661915
+PASS  conversion_rate / variant_b p-value                        app=0.17836650244142493    independent=0.17836637533027222
+PASS  conversion_rate / variant_c                                app=0.024                  independent=0.024
+PASS  conversion_rate / variant_c lift vs control                app=-0.044308579668348926  independent=-0.044308579668348926
+PASS  conversion_rate / variant_c p-value                        app=0.2302806729141258     independent=0.23028054337672543
+PASS  revenue / control                                          app=88042.9                independent=88042.9
+PASS  revenue / variant_a                                        app=108487.12              independent=108487.12
+PASS  revenue / variant_a lift vs control                        app=0.23220748067135455    independent=0.23220748067135455
+PASS  revenue / variant_b                                        app=103301.74              independent=103301.74
+PASS  revenue / variant_b lift vs control                        app=0.17331141977376952    independent=0.17331141977376952
+PASS  revenue / variant_c                                        app=79290.72000000002      independent=79290.72000000002
+PASS  revenue / variant_c lift vs control                        app=-0.09940812944598575   independent=-0.09940812944598575
+PASS  aov / control                                              app=63.47721701514059      independent=63.47721701514059
+PASS  aov / variant_a                                            app=59.772517906336084     independent=59.772517906336084
+PASS  aov / variant_a lift vs control                            app=-0.05836265802139466   independent=-0.05836265802139466
+PASS  aov / variant_b                                            app=72.69650950035187      independent=72.69650950035187
+PASS  aov / variant_b lift vs control                            app=0.14523781789318663    independent=0.14523781789318663
+PASS  aov / variant_c                                            app=58.864677060133644     independent=58.864677060133644
+PASS  aov / variant_c lift vs control                            app=-0.07266449557652727   independent=-0.07266449557652727
+PASS  revenue_per_visitor / control                              app=1.594084843656642      independent=1.594084843656642
+PASS  revenue_per_visitor / variant_a                            app=1.7967690753407641     independent=1.7967690753407641
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.12714770640387532    independent=0.12714770640387532
+PASS  revenue_per_visitor / variant_b                            app=1.7362804222132582     independent=1.7362804222132582
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.08920201400976652    independent=0.08920201400976652
+PASS  revenue_per_visitor / variant_c                            app=1.4127522494432074     independent=1.4127522494432074
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.11375341465356323   independent=-0.11375341465356323
+PASS  refund_rate / control                                      app=0.050468637346791634   independent=0.050468637346791634
+PASS  refund_rate / variant_a                                    app=0.0440771349862259     independent=0.0440771349862259
+PASS  refund_rate / variant_a lift vs control                    app=-0.12664305391578112   independent=-0.12664305391578112
+PASS  refund_rate / variant_b                                    app=0.019704433497536946   independent=0.019704433497536946
+PASS  refund_rate / variant_b lift vs control                    app=-0.6095707248416607    independent=-0.6095707248416607
+PASS  refund_rate / variant_c                                    app=0.06533036377134373    independent=0.06533036377134373
+PASS  refund_rate / variant_c lift vs control                    app=0.2944744935836251     independent=0.2944744935836251
+PASS  net_revenue / control                                      app=83937.9                independent=83937.9
+PASS  net_revenue / variant_a                                    app=104169.54              independent=104169.54
+PASS  net_revenue / variant_a lift vs control                    app=0.24103104795330835    independent=0.24103104795330835
+PASS  net_revenue / variant_b                                    app=101543.90000000001     independent=101543.90000000001
+PASS  net_revenue / variant_b lift vs control                    app=0.20975030349818158    independent=0.20975030349818158
+PASS  net_revenue / variant_c                                    app=74534.08000000002      independent=74534.08000000002
+PASS  net_revenue / variant_c lift vs control                    app=-0.11203306253789978   independent=-0.11203306253789978
+PASS  net_revenue_per_visitor / control                          app=1.519760641668628      independent=1.519760641668628
+PASS  net_revenue_per_visitor / variant_a                        app=1.7252611007138243     independent=1.7252611007138243
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.13521896370442005    independent=0.13521896370442005
+PASS  net_revenue_per_visitor / variant_b                        app=1.7067349065483395     independent=1.7067349065483395
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.12302875844608151    independent=0.12302875844608151
+PASS  net_revenue_per_visitor / variant_c                        app=1.3280014253897554     independent=1.3280014253897554
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.12617724858852095   independent=-0.12617724858852095
+
+=== demo-data.csv  range: 2026-11-04 .. 2026-11-11 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=30631                  independent=30631
+PASS  visitors / variant_a                                       app=30872                  independent=30872
+PASS  visitors / variant_a lift vs control                       app=0.007867846299500506   independent=0.007867846299500506
+PASS  visitors / variant_b                                       app=39314                  independent=39314
+PASS  visitors / variant_b lift vs control                       app=0.2834709934380203     independent=0.2834709934380203
+PASS  visitors / variant_c                                       app=30110                  independent=30110
+PASS  visitors / variant_c lift vs control                       app=-0.01700891253958408   independent=-0.01700891253958408
+PASS  orders / control                                           app=776                    independent=776
+PASS  orders / variant_a                                         app=897                    independent=897
+PASS  orders / variant_a lift vs control                         app=0.1559278350515464     independent=0.1559278350515464
+PASS  orders / variant_b                                         app=937                    independent=937
+PASS  orders / variant_b lift vs control                         app=0.20747422680412372    independent=0.20747422680412372
+PASS  orders / variant_c                                         app=649                    independent=649
+PASS  orders / variant_c lift vs control                         app=-0.163659793814433     independent=-0.163659793814433
+PASS  conversion_rate / control                                  app=0.025333812151088767   independent=0.025333812151088767
+PASS  conversion_rate / variant_a                                app=0.029055454781031356   independent=0.029055454781031356
+PASS  conversion_rate / variant_a lift vs control                app=0.14690416932702502    independent=0.14690416932702502
+PASS  conversion_rate / variant_a p-value                        app=0.004556046633483302   independent=0.00455591997112359
+PASS  conversion_rate / variant_b                                app=0.02383374879177901    independent=0.02383374879177901
+PASS  conversion_rate / variant_b lift vs control                app=-0.05921190819460981   independent=-0.05921190819460981
+PASS  conversion_rate / variant_b p-value                        app=0.20287152559406252    independent=0.20287138809862393
+PASS  conversion_rate / variant_c                                app=0.021554300896712057   independent=0.021554300896712057
+PASS  conversion_rate / variant_c lift vs control                app=-0.14918841395981056   independent=-0.14918841395981056
+PASS  conversion_rate / variant_c p-value                        app=0.002091501746935842   independent=0.0020913645299751593
+PASS  revenue / control                                          app=49043.16               independent=49043.16
+PASS  revenue / variant_a                                        app=53553.14               independent=53553.14
+PASS  revenue / variant_a lift vs control                        app=0.09195940881460321    independent=0.09195940881460321
+PASS  revenue / variant_b                                        app=68391.79               independent=68391.79
+PASS  revenue / variant_b lift vs control                        app=0.39452249814245227    independent=0.39452249814245227
+PASS  revenue / variant_c                                        app=36862.450000000004     independent=36862.450000000004
+PASS  revenue / variant_c lift vs control                        app=-0.24836715252442948   independent=-0.24836715252442948
+PASS  aov / control                                              app=63.19994845360825      independent=63.19994845360825
+PASS  aov / variant_a                                            app=59.702497212931995     independent=59.702497212931995
+PASS  aov / variant_a lift vs control                            app=-0.055339463500410135  independent=-0.055339463500410135
+PASS  aov / variant_b                                            app=72.99017075773746      independent=72.99017075773746
+PASS  aov / variant_b lift vs control                            app=0.15490870710623594    independent=0.15490870710623594
+PASS  aov / variant_c                                            app=56.79884437596303      independent=56.79884437596303
+PASS  aov / variant_c lift vs control                            app=-0.1012833749752808    independent=-0.1012833749752808
+PASS  revenue_per_visitor / control                              app=1.6010956220822044     independent=1.6010956220822044
+PASS  revenue_per_visitor / variant_a                            app=1.734683208084996      independent=1.734683208084996
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.08343510791008397    independent=0.08343510791008397
+PASS  revenue_per_visitor / variant_b                            app=1.7396293941089687     independent=1.7396293941089687
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.08652435876790601    independent=0.08652435876790601
+PASS  revenue_per_visitor / variant_c                            app=1.2242593822650283     independent=1.2242593822650283
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.23536148286203254   independent=-0.23536148286203254
+PASS  refund_rate / control                                      app=0.05283505154639175    independent=0.05283505154639175
+PASS  refund_rate / variant_a                                    app=0.042363433667781496   independent=0.042363433667781496
+PASS  refund_rate / variant_a lift vs control                    app=-0.19819452375125754   independent=-0.19819452375125754
+PASS  refund_rate / variant_b                                    app=0.021344717182497332   independent=0.021344717182497332
+PASS  refund_rate / variant_b lift vs control                    app=-0.5960121821068798    independent=-0.5960121821068798
+PASS  refund_rate / variant_c                                    app=0.060092449922958396   independent=0.060092449922958396
+PASS  refund_rate / variant_c lift vs control                    app=0.13735954000526138    independent=0.13735954000526138
+PASS  net_revenue / control                                      app=46593.39000000001      independent=46593.39000000001
+PASS  net_revenue / variant_a                                    app=51477.05               independent=51477.05
+PASS  net_revenue / variant_a lift vs control                    app=0.10481443827117957    independent=0.10481443827117957
+PASS  net_revenue / variant_b                                    app=67160.86               independent=67160.86
+PASS  net_revenue / variant_b lift vs control                    app=0.44142463126207365    independent=0.44142463126207365
+PASS  net_revenue / variant_c                                    app=34773.560000000005     independent=34773.560000000005
+PASS  net_revenue / variant_c lift vs control                    app=-0.2536804040229741    independent=-0.2536804040229741
+PASS  net_revenue_per_visitor / control                          app=1.521118801214456      independent=1.521118801214456
+PASS  net_revenue_per_visitor / variant_a                        app=1.6674348924591864     independent=1.6674348924591864
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.09618978552359754    independent=0.09618978552359754
+PASS  net_revenue_per_visitor / variant_b                        app=1.7083191738312051     independent=1.7083191738312051
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.1230675555829623     independent=0.1230675555829623
+PASS  net_revenue_per_visitor / variant_c                        app=1.1548840916638992     independent=1.1548840916638992
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.2407666707282537    independent=-0.2407666707282537
+
+=== demo-data.csv  range: 2026-11-08 .. 2026-11-08 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=2261                   independent=2261
+PASS  visitors / variant_a                                       app=4213                   independent=4213
+PASS  visitors / variant_a lift vs control                       app=0.8633348076072535     independent=0.8633348076072535
+PASS  visitors / variant_b                                       app=3517                   independent=3517
+PASS  visitors / variant_b lift vs control                       app=0.5555064130915525     independent=0.5555064130915525
+PASS  visitors / variant_c                                       app=3097                   independent=3097
+PASS  visitors / variant_c lift vs control                       app=0.3697478991596639     independent=0.3697478991596639
+PASS  orders / control                                           app=49                     independent=49
+PASS  orders / variant_a                                         app=124                    independent=124
+PASS  orders / variant_a lift vs control                         app=1.530612244897959      independent=1.530612244897959
+PASS  orders / variant_b                                         app=87                     independent=87
+PASS  orders / variant_b lift vs control                         app=0.7755102040816326     independent=0.7755102040816326
+PASS  orders / variant_c                                         app=95                     independent=95
+PASS  orders / variant_c lift vs control                         app=0.9387755102040817     independent=0.9387755102040817
+PASS  conversion_rate / control                                  app=0.021671826625386997   independent=0.021671826625386997
+PASS  conversion_rate / variant_a                                app=0.029432708283883217   independent=0.029432708283883217
+PASS  conversion_rate / variant_a lift vs control                app=0.3581092536706113     independent=0.3581092536706113
+PASS  conversion_rate / variant_a p-value                        app=0.06490200344871       independent=0.06490212309752241
+PASS  conversion_rate / variant_b                                app=0.024736991754336083   independent=0.024736991754336083
+PASS  conversion_rate / variant_b lift vs control                app=0.14143547666436496    independent=0.14143547666436496
+PASS  conversion_rate / variant_b p-value                        app=0.4532214396960903     independent=0.45322157549559083
+PASS  conversion_rate / variant_c                                app=0.03067484662576687    independent=0.03067484662576687
+PASS  conversion_rate / variant_c lift vs control                app=0.41542506573181415    independent=0.41542506573181415
+PASS  conversion_rate / variant_c p-value                        app=0.04416331057943035    independent=0.04416344805671679
+PASS  revenue / control                                          app=2795.16                independent=2795.16
+PASS  revenue / variant_a                                        app=8000.59                independent=8000.59
+PASS  revenue / variant_a lift vs control                        app=1.8623012636128167     independent=1.8623012636128167
+PASS  revenue / variant_b                                        app=6319.36                independent=6319.36
+PASS  revenue / variant_b lift vs control                        app=1.2608222785099958     independent=1.2608222785099958
+PASS  revenue / variant_c                                        app=5292.13                independent=5292.13
+PASS  revenue / variant_c lift vs control                        app=0.8933191659869204     independent=0.8933191659869204
+PASS  aov / control                                              app=57.04408163265306      independent=57.04408163265306
+PASS  aov / variant_a                                            app=64.52088709677419      independent=64.52088709677419
+PASS  aov / variant_a lift vs control                            app=0.13107066062119352    independent=0.13107066062119352
+PASS  aov / variant_b                                            app=72.63632183908045      independent=72.63632183908045
+PASS  aov / variant_b lift vs control                            app=0.27333668559758373    independent=0.27333668559758373
+PASS  aov / variant_c                                            app=55.706631578947366     independent=55.706631578947366
+PASS  aov / variant_c lift vs control                            app=-0.02344590385937801   independent=-0.02344590385937801
+PASS  revenue_per_visitor / control                              app=1.2362494471472798     independent=1.2362494471472798
+PASS  revenue_per_visitor / variant_a                            app=1.8990244481367198     independent=1.8990244481367198
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.5361175307449749     independent=0.5361175307449749
+PASS  revenue_per_visitor / variant_b                            app=1.7968040943986352     independent=1.7968040943986352
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.4534316666793009     independent=0.4534316666793009
+PASS  revenue_per_visitor / variant_c                            app=1.708792379722312      independent=1.708792379722312
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.3822391457205125     independent=0.3822391457205125
+PASS  refund_rate / control                                      app=0.061224489795918366   independent=0.061224489795918366
+PASS  refund_rate / variant_a                                    app=0.04838709677419355    independent=0.04838709677419355
+PASS  refund_rate / variant_a lift vs control                    app=-0.20967741935483872   independent=-0.20967741935483872
+PASS  refund_rate / variant_b                                    app=0.034482758620689655   independent=0.034482758620689655
+PASS  refund_rate / variant_b lift vs control                    app=-0.4367816091954023    independent=-0.4367816091954023
+PASS  refund_rate / variant_c                                    app=0.06315789473684211    independent=0.06315789473684211
+PASS  refund_rate / variant_c lift vs control                    app=0.03157894736842111    independent=0.03157894736842111
+PASS  net_revenue / control                                      app=2649.48                independent=2649.48
+PASS  net_revenue / variant_a                                    app=7629.64                independent=7629.64
+PASS  net_revenue / variant_a lift vs control                    app=1.8796745021664627     independent=1.8796745021664627
+PASS  net_revenue / variant_b                                    app=6135.66                independent=6135.66
+PASS  net_revenue / variant_b lift vs control                    app=1.3157978169301145     independent=1.3157978169301145
+PASS  net_revenue / variant_c                                    app=4965.02                independent=4965.02
+PASS  net_revenue / variant_c lift vs control                    app=0.8739601733170284     independent=0.8739601733170284
+PASS  net_revenue_per_visitor / control                          app=1.1718177797434763     independent=1.1718177797434763
+PASS  net_revenue_per_visitor / variant_a                        app=1.8109755518632804     independent=1.8109755518632804
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.5454412649889325     independent=0.5454412649889325
+PASS  net_revenue_per_visitor / variant_b                        app=1.7445720784759737     independent=1.7445720784759737
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.48877420076172556    independent=0.48877420076172556
+PASS  net_revenue_per_visitor / variant_c                        app=1.6031708104617373     independent=1.6031708104617373
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=0.3681058934032293     independent=0.3681058934032293
+
+=== demo-data.csv  range: 2026-11-01 .. 2026-11-01 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4171                   independent=4171
+PASS  visitors / variant_a                                       app=5664                   independent=5664
+PASS  visitors / variant_a lift vs control                       app=0.3579477343562695     independent=0.3579477343562695
+PASS  visitors / variant_b                                       app=2355                   independent=2355
+PASS  visitors / variant_b lift vs control                       app=-0.43538719731479264   independent=-0.43538719731479264
+PASS  visitors / variant_c                                       app=4805                   independent=4805
+PASS  visitors / variant_c lift vs control                       app=0.15200191800527452    independent=0.15200191800527452
+PASS  orders / control                                           app=106                    independent=106
+PASS  orders / variant_a                                         app=148                    independent=148
+PASS  orders / variant_a lift vs control                         app=0.39622641509433965    independent=0.39622641509433965
+PASS  orders / variant_b                                         app=51                     independent=51
+PASS  orders / variant_b lift vs control                         app=-0.5188679245283019    independent=-0.5188679245283019
+PASS  orders / variant_c                                         app=136                    independent=136
+PASS  orders / variant_c lift vs control                         app=0.2830188679245283     independent=0.2830188679245283
+PASS  conversion_rate / control                                  app=0.02541356988731719    independent=0.02541356988731719
+PASS  conversion_rate / variant_a                                app=0.026129943502824857   independent=0.026129943502824857
+PASS  conversion_rate / variant_a lift vs control                app=0.028188625946061183   independent=0.028188625946061183
+PASS  conversion_rate / variant_a p-value                        app=0.8248173506896903     independent=0.8248172714620008
+PASS  conversion_rate / variant_b                                app=0.02165605095541401    independent=0.02165605095541401
+PASS  conversion_rate / variant_b lift vs control                app=-0.147854825141209     independent=-0.147854825141209
+PASS  conversion_rate / variant_b p-value                        app=0.3414106072644716     independent=0.3414106258048055
+PASS  conversion_rate / variant_c                                app=0.02830385015608741    independent=0.02830385015608741
+PASS  conversion_rate / variant_c lift vs control                app=0.11372980189660932    independent=0.11372980189660932
+PASS  conversion_rate / variant_c p-value                        app=0.39911292245852126    independent=0.3991130197287893
+PASS  revenue / control                                          app=6942.68                independent=6942.68
+PASS  revenue / variant_a                                        app=9294.3                 independent=9294.3
+PASS  revenue / variant_a lift vs control                        app=0.338719341810367      independent=0.338719341810367
+PASS  revenue / variant_b                                        app=3961.75                independent=3961.75
+PASS  revenue / variant_b lift vs control                        app=-0.4293630125542298    independent=-0.4293630125542298
+PASS  revenue / variant_c                                        app=8167.6                 independent=8167.6
+PASS  revenue / variant_c lift vs control                        app=0.1764333081749411     independent=0.1764333081749411
+PASS  aov / control                                              app=65.49698113207548      independent=65.49698113207548
+PASS  aov / variant_a                                            app=62.79932432432432      independent=62.79932432432432
+PASS  aov / variant_a lift vs control                            app=-0.04118749843311557   independent=-0.04118749843311557
+PASS  aov / variant_b                                            app=77.68137254901961      independent=77.68137254901961
+PASS  aov / variant_b lift vs control                            app=0.1860298170441499     independent=0.1860298170441499
+PASS  aov / variant_c                                            app=60.05588235294118      independent=60.05588235294118
+PASS  aov / variant_c lift vs control                            app=-0.08307403921659      independent=-0.08307403921659
+PASS  revenue_per_visitor / control                              app=1.6645121074082954     independent=1.6645121074082954
+PASS  revenue_per_visitor / variant_a                            app=1.6409427966101693     independent=1.6409427966101693
+PASS  revenue_per_visitor / variant_a lift vs control            app=-0.0141598914740394    independent=-0.0141598914740394
+PASS  revenue_per_visitor / variant_b                            app=1.6822717622080678     independent=1.6822717622080678
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.010669585832826954   independent=0.010669585832826954
+PASS  revenue_per_visitor / variant_c                            app=1.6998126951092614     independent=1.6998126951092614
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.021207768657165418   independent=0.021207768657165418
+PASS  refund_rate / control                                      app=0.05660377358490566    independent=0.05660377358490566
+PASS  refund_rate / variant_a                                    app=0.0472972972972973     independent=0.0472972972972973
+PASS  refund_rate / variant_a lift vs control                    app=-0.1644144144144144    independent=-0.1644144144144144
+PASS  refund_rate / variant_b                                    app=0.0392156862745098     independent=0.0392156862745098
+PASS  refund_rate / variant_b lift vs control                    app=-0.30718954248366015   independent=-0.30718954248366015
+PASS  refund_rate / variant_c                                    app=0.08088235294117647    independent=0.08088235294117647
+PASS  refund_rate / variant_c lift vs control                    app=0.428921568627451      independent=0.428921568627451
+PASS  net_revenue / control                                      app=6596.110000000001      independent=6596.110000000001
+PASS  net_revenue / variant_a                                    app=8894.56                independent=8894.56
+PASS  net_revenue / variant_a lift vs control                    app=0.34845537748764027    independent=0.34845537748764027
+PASS  net_revenue / variant_b                                    app=3820.42                independent=3820.42
+PASS  net_revenue / variant_b lift vs control                    app=-0.42080711207059923   independent=-0.42080711207059923
+PASS  net_revenue / variant_c                                    app=7509.5                 independent=7509.5
+PASS  net_revenue / variant_c lift vs control                    app=0.13847404000236493    independent=0.13847404000236493
+PASS  net_revenue_per_visitor / control                          app=1.581421721409734      independent=1.581421721409734
+PASS  net_revenue_per_visitor / variant_a                        app=1.570367231638418      independent=1.570367231638418
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=-0.006990222545736561  independent=-0.006990222545736561
+PASS  net_revenue_per_visitor / variant_b                        app=1.6222590233545648     independent=1.6222590233545648
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.025823157347571492   independent=0.025823157347571492
+PASS  net_revenue_per_visitor / variant_c                        app=1.5628511966701353     independent=1.5628511966701353
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.011742930104086486  independent=-0.011742930104086486
+
+=== demo-data.csv  range: 2026-11-02 .. 2026-11-02 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=2134                   independent=2134
+PASS  visitors / variant_a                                       app=4342                   independent=4342
+PASS  visitors / variant_a lift vs control                       app=1.034676663542643      independent=1.034676663542643
+PASS  visitors / variant_b                                       app=3792                   independent=3792
+PASS  visitors / variant_b lift vs control                       app=0.7769447047797563     independent=0.7769447047797563
+PASS  visitors / variant_c                                       app=5388                   independent=5388
+PASS  visitors / variant_c lift vs control                       app=1.5248359887535146     independent=1.5248359887535146
+PASS  orders / control                                           app=55                     independent=55
+PASS  orders / variant_a                                         app=136                    independent=136
+PASS  orders / variant_a lift vs control                         app=1.4727272727272727     independent=1.4727272727272727
+PASS  orders / variant_b                                         app=98                     independent=98
+PASS  orders / variant_b lift vs control                         app=0.7818181818181819     independent=0.7818181818181819
+PASS  orders / variant_c                                         app=139                    independent=139
+PASS  orders / variant_c lift vs control                         app=1.5272727272727273     independent=1.5272727272727273
+PASS  conversion_rate / control                                  app=0.02577319587628866    independent=0.02577319587628866
+PASS  conversion_rate / variant_a                                app=0.03132197144173192    independent=0.03132197144173192
+PASS  conversion_rate / variant_a lift vs control                app=0.21529249193919853    independent=0.21529249193919853
+PASS  conversion_rate / variant_a p-value                        app=0.21476256263591842    independent=0.21476242627599174
+PASS  conversion_rate / variant_b                                app=0.025843881856540084   independent=0.025843881856540084
+PASS  conversion_rate / variant_b lift vs control                app=0.0027426160337553312  independent=0.0027426160337553312
+PASS  conversion_rate / variant_b p-value                        app=0.9868592026444962     independent=0.9868592723861445
+PASS  conversion_rate / variant_c                                app=0.025798069784706754   independent=0.025798069784706754
+PASS  conversion_rate / variant_c lift vs control                app=0.0009651076466221196  independent=0.0009651076466221196
+PASS  conversion_rate / variant_c p-value                        app=0.9951048263539932     independent=0.9951048563792171
+PASS  revenue / control                                          app=3373.08                independent=3373.08
+PASS  revenue / variant_a                                        app=7451.48                independent=7451.48
+PASS  revenue / variant_a lift vs control                        app=1.2091026598835486     independent=1.2091026598835486
+PASS  revenue / variant_b                                        app=7078.97                independent=7078.97
+PASS  revenue / variant_b lift vs control                        app=1.0986665006462937     independent=1.0986665006462937
+PASS  revenue / variant_c                                        app=8793.16                independent=8793.16
+PASS  revenue / variant_c lift vs control                        app=1.6068637565666988     independent=1.6068637565666988
+PASS  aov / control                                              app=61.32872727272727      independent=61.32872727272727
+PASS  aov / variant_a                                            app=54.79029411764706      independent=54.79029411764706
+PASS  aov / variant_a lift vs control                            app=-0.10661289490003549   independent=-0.10661289490003549
+PASS  aov / variant_b                                            app=72.23438775510205      independent=72.23438775510205
+PASS  aov / variant_b lift vs control                            app=0.17782303607700167    independent=0.17782303607700167
+PASS  aov / variant_c                                            app=63.26014388489209      independent=63.26014388489209
+PASS  aov / variant_c lift vs control                            app=0.03149285331775853    independent=0.03149285331775853
+PASS  revenue_per_visitor / control                              app=1.5806373008434864     independent=1.5806373008434864
+PASS  revenue_per_visitor / variant_a                            app=1.7161400276370335     independent=1.7161400276370335
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.08572664122328245    independent=0.08572664122328245
+PASS  revenue_per_visitor / variant_b                            app=1.8668169831223629     independent=1.8668169831223629
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.1810533524206726     independent=0.1810533524206726
+PASS  revenue_per_visitor / variant_c                            app=1.6319896065330364     independent=1.6319896065330364
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.03248835495793151    independent=0.03248835495793151
+PASS  refund_rate / control                                      app=0.03636363636363636    independent=0.03636363636363636
+PASS  refund_rate / variant_a                                    app=0.058823529411764705   independent=0.058823529411764705
+PASS  refund_rate / variant_a lift vs control                    app=0.6176470588235294     independent=0.6176470588235294
+PASS  refund_rate / variant_b                                    app=0.02040816326530612    independent=0.02040816326530612
+PASS  refund_rate / variant_b lift vs control                    app=-0.4387755102040817    independent=-0.4387755102040817
+PASS  refund_rate / variant_c                                    app=0.07913669064748201    independent=0.07913669064748201
+PASS  refund_rate / variant_c lift vs control                    app=1.1762589928057554     independent=1.1762589928057554
+PASS  net_revenue / control                                      app=3267.38                independent=3267.38
+PASS  net_revenue / variant_a                                    app=7090.03                independent=7090.03
+PASS  net_revenue / variant_a lift vs control                    app=1.1699435021332074     independent=1.1699435021332074
+PASS  net_revenue / variant_b                                    app=6947.33                independent=6947.33
+PASS  net_revenue / variant_b lift vs control                    app=1.1262693656691294     independent=1.1262693656691294
+PASS  net_revenue / variant_c                                    app=8204.69                independent=8204.69
+PASS  net_revenue / variant_c lift vs control                    app=1.5110914555393007     independent=1.5110914555393007
+PASS  net_revenue_per_visitor / control                          app=1.5311059044048736     independent=1.5311059044048736
+PASS  net_revenue_per_visitor / variant_a                        app=1.6328949792722247     independent=1.6328949792722247
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.0664807539272834     independent=0.0664807539272834
+PASS  net_revenue_per_visitor / variant_b                        app=1.8321017932489452     independent=1.8321017932489452
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.19658724323257432    independent=0.19658724323257432
+PASS  net_revenue_per_visitor / variant_c                        app=1.5227709725315517     independent=1.5227709725315517
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.005443733088183481  independent=-0.005443733088183481
+
+=== demo-data.csv  range: 2026-11-03 .. 2026-11-03 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4149                   independent=4149
+PASS  visitors / variant_a                                       app=5727                   independent=5727
+PASS  visitors / variant_a lift vs control                       app=0.38033261026753434    independent=0.38033261026753434
+PASS  visitors / variant_b                                       app=4835                   independent=4835
+PASS  visitors / variant_b lift vs control                       app=0.1653410460351892     independent=0.1653410460351892
+PASS  visitors / variant_c                                       app=3350                   independent=3350
+PASS  visitors / variant_c lift vs control                       app=-0.1925765244637262    independent=-0.1925765244637262
+PASS  orders / control                                           app=112                    independent=112
+PASS  orders / variant_a                                         app=190                    independent=190
+PASS  orders / variant_a lift vs control                         app=0.6964285714285714     independent=0.6964285714285714
+PASS  orders / variant_b                                         app=119                    independent=119
+PASS  orders / variant_b lift vs control                         app=0.0625                 independent=0.0625
+PASS  orders / variant_c                                         app=93                     independent=93
+PASS  orders / variant_c lift vs control                         app=-0.16964285714285715   independent=-0.16964285714285715
+PASS  conversion_rate / control                                  app=0.026994456495541094   independent=0.026994456495541094
+PASS  conversion_rate / variant_a                                app=0.033176182992840926   independent=0.033176182992840926
+PASS  conversion_rate / variant_a lift vs control                app=0.22899985033300896    independent=0.22899985033300896
+PASS  conversion_rate / variant_a p-value                        app=0.07822040498056637    independent=0.07822049376119766
+PASS  conversion_rate / variant_b                                app=0.024612202688728026   independent=0.024612202688728026
+PASS  conversion_rate / variant_b lift vs control                app=-0.08824974146845913   independent=-0.08824974146845913
+PASS  conversion_rate / variant_b p-value                        app=0.4769432701054588     independent=0.4769434088146869
+PASS  conversion_rate / variant_c                                app=0.027761194029850746   independent=0.027761194029850746
+PASS  conversion_rate / variant_c lift vs control                app=0.028403518123667378   independent=0.028403518123667378
+PASS  conversion_rate / variant_c p-value                        app=0.8395777751449143     independent=0.839577721887796
+PASS  revenue / control                                          app=7176.16                independent=7176.16
+PASS  revenue / variant_a                                        app=11202.21               independent=11202.21
+PASS  revenue / variant_a lift vs control                        app=0.5610312479097456     independent=0.5610312479097456
+PASS  revenue / variant_b                                        app=8802.48                independent=8802.48
+PASS  revenue / variant_b lift vs control                        app=0.22662816882566716    independent=0.22662816882566716
+PASS  revenue / variant_c                                        app=5517.33                independent=5517.33
+PASS  revenue / variant_c lift vs control                        app=-0.2311584468573722    independent=-0.2311584468573722
+PASS  aov / control                                              app=64.07285714285715      independent=64.07285714285715
+PASS  aov / variant_a                                            app=58.958999999999996     independent=58.958999999999996
+PASS  aov / variant_a lift vs control                            app=-0.0798131591268869    independent=-0.0798131591268869
+PASS  aov / variant_b                                            app=73.97042016806722      independent=73.97042016806722
+PASS  aov / variant_b lift vs control                            app=0.15447357065945136    independent=0.15447357065945136
+PASS  aov / variant_c                                            app=59.326129032258066     independent=59.326129032258066
+PASS  aov / variant_c lift vs control                            app=-0.07408329083898588   independent=-0.07408329083898588
+PASS  revenue_per_visitor / control                              app=1.7296119546878765     independent=1.7296119546878765
+PASS  revenue_per_visitor / variant_a                            app=1.9560345730749082     independent=1.9560345730749082
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.13090948971146052    independent=0.13090948971146052
+PASS  revenue_per_visitor / variant_b                            app=1.8205749741468458     independent=1.8205749741468458
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.05259157651658594    independent=0.05259157651658594
+PASS  revenue_per_visitor / variant_c                            app=1.6469641791044776     independent=1.6469641791044776
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.04778399880932453   independent=-0.04778399880932453
+PASS  refund_rate / control                                      app=0.05357142857142857    independent=0.05357142857142857
+PASS  refund_rate / variant_a                                    app=0.031578947368421054   independent=0.031578947368421054
+PASS  refund_rate / variant_a lift vs control                    app=-0.41052631578947363   independent=-0.41052631578947363
+PASS  refund_rate / variant_b                                    app=0                      independent=0
+PASS  refund_rate / variant_b lift vs control                    app=-1                     independent=-1
+PASS  refund_rate / variant_c                                    app=0.053763440860215055   independent=0.053763440860215055
+PASS  refund_rate / variant_c lift vs control                    app=0.0035842293906810747  independent=0.0035842293906810747
+PASS  net_revenue / control                                      app=6859.349999999999      independent=6859.349999999999
+PASS  net_revenue / variant_a                                    app=10873.169999999998     independent=10873.169999999998
+PASS  net_revenue / variant_a lift vs control                    app=0.5851604014957684     independent=0.5851604014957684
+PASS  net_revenue / variant_b                                    app=8802.48                independent=8802.48
+PASS  net_revenue / variant_b lift vs control                    app=0.28328194362439596    independent=0.28328194362439596
+PASS  net_revenue / variant_c                                    app=5272.43                independent=5272.43
+PASS  net_revenue / variant_c lift vs control                    app=-0.23135136711204404   independent=-0.23135136711204404
+PASS  net_revenue_per_visitor / control                          app=1.6532537960954445     independent=1.6532537960954445
+PASS  net_revenue_per_visitor / variant_a                        app=1.898580408590885      independent=1.898580408590885
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.1483901703869292     independent=0.1483901703869292
+PASS  net_revenue_per_visitor / variant_b                        app=1.8205749741468458     independent=1.8205749741468458
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.10120719422908347    independent=0.10120719422908347
+PASS  net_revenue_per_visitor / variant_c                        app=1.5738597014925375     independent=1.5738597014925375
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.048022931984438945  independent=-0.048022931984438945
+
+=== demo-data.csv  range: 2026-11-04 .. 2026-11-04 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=5871                   independent=5871
+PASS  visitors / variant_a                                       app=5722                   independent=5722
+PASS  visitors / variant_a lift vs control                       app=-0.025378981434167943  independent=-0.025378981434167943
+PASS  visitors / variant_b                                       app=5979                   independent=5979
+PASS  visitors / variant_b lift vs control                       app=0.018395503321410323   independent=0.018395503321410323
+PASS  visitors / variant_c                                       app=3190                   independent=3190
+PASS  visitors / variant_c lift vs control                       app=-0.4566513370805655    independent=-0.4566513370805655
+PASS  orders / control                                           app=145                    independent=145
+PASS  orders / variant_a                                         app=184                    independent=184
+PASS  orders / variant_a lift vs control                         app=0.2689655172413793     independent=0.2689655172413793
+PASS  orders / variant_b                                         app=132                    independent=132
+PASS  orders / variant_b lift vs control                         app=-0.0896551724137931    independent=-0.0896551724137931
+PASS  orders / variant_c                                         app=76                     independent=76
+PASS  orders / variant_c lift vs control                         app=-0.47586206896551725   independent=-0.47586206896551725
+PASS  conversion_rate / control                                  app=0.024697666496337933   independent=0.024697666496337933
+PASS  conversion_rate / variant_a                                app=0.03215658860538273    independent=0.03215658860538273
+PASS  conversion_rate / variant_a lift vs control                app=0.3020091841531173     independent=0.3020091841531173
+PASS  conversion_rate / variant_a p-value                        app=0.015605261713691476   independent=0.015605267233973485
+PASS  conversion_rate / variant_b                                app=0.02207727044656297    independent=0.02207727044656297
+PASS  conversion_rate / variant_b lift vs control                app=-0.10609893247054347   independent=-0.10609893247054347
+PASS  conversion_rate / variant_b p-value                        app=0.3452123070476647     independent=0.34521233150715114
+PASS  conversion_rate / variant_c                                app=0.023824451410658306   independent=0.023824451410658306
+PASS  conversion_rate / variant_c lift vs control                app=-0.03535617771051785   independent=-0.03535617771051785
+PASS  conversion_rate / variant_c p-value                        app=0.7969022023113264     independent=0.7969020862135461
+PASS  revenue / control                                          app=8565.76                independent=8565.76
+PASS  revenue / variant_a                                        app=11250.71               independent=11250.71
+PASS  revenue / variant_a lift vs control                        app=0.3134514625672443     independent=0.3134514625672443
+PASS  revenue / variant_b                                        app=8835.58                independent=8835.58
+PASS  revenue / variant_b lift vs control                        app=0.03149983188882244    independent=0.03149983188882244
+PASS  revenue / variant_c                                        app=4801.13                independent=4801.13
+PASS  revenue / variant_c lift vs control                        app=-0.439497487671847     independent=-0.439497487671847
+PASS  aov / control                                              app=59.07420689655173      independent=59.07420689655173
+PASS  aov / variant_a                                            app=61.145163043478256     independent=61.145163043478256
+PASS  aov / variant_a lift vs control                            app=0.03505685908831748    independent=0.03505685908831748
+PASS  aov / variant_b                                            app=66.93621212121212      independent=66.93621212121212
+PASS  aov / variant_b lift vs control                            app=0.13308693654453976    independent=0.13308693654453976
+PASS  aov / variant_c                                            app=63.172763157894735     independent=63.172763157894735
+PASS  aov / variant_c lift vs control                            app=0.06937979325766025    independent=0.06937979325766025
+PASS  revenue_per_visitor / control                              app=1.4589950604667008     independent=1.4589950604667008
+PASS  revenue_per_visitor / variant_a                            app=1.9662198531981823     independent=1.9662198531981823
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.3476535366536685     independent=0.3476535366536685
+PASS  revenue_per_visitor / variant_b                            app=1.4777688576685064     independent=1.4777688576685064
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.012867622180845684   independent=0.012867622180845684
+PASS  revenue_per_visitor / variant_c                            app=1.5050564263322885     independent=1.5050564263322885
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.0315706112472058     independent=0.0315706112472058
+PASS  refund_rate / control                                      app=0.041379310344827586   independent=0.041379310344827586
+PASS  refund_rate / variant_a                                    app=0.03260869565217391    independent=0.03260869565217391
+PASS  refund_rate / variant_a lift vs control                    app=-0.21195652173913043   independent=-0.21195652173913043
+PASS  refund_rate / variant_b                                    app=0.030303030303030304   independent=0.030303030303030304
+PASS  refund_rate / variant_b lift vs control                    app=-0.2676767676767676    independent=-0.2676767676767676
+PASS  refund_rate / variant_c                                    app=0.07894736842105263    independent=0.07894736842105263
+PASS  refund_rate / variant_c lift vs control                    app=0.9078947368421052     independent=0.9078947368421052
+PASS  net_revenue / control                                      app=8230.27                independent=8230.27
+PASS  net_revenue / variant_a                                    app=10922.13               independent=10922.13
+PASS  net_revenue / variant_a lift vs control                    app=0.3270682492797926     independent=0.3270682492797926
+PASS  net_revenue / variant_b                                    app=8594.67                independent=8594.67
+PASS  net_revenue / variant_b lift vs control                    app=0.0442755826965579     independent=0.0442755826965579
+PASS  net_revenue / variant_c                                    app=4431.78                independent=4431.78
+PASS  net_revenue / variant_c lift vs control                    app=-0.4615267785868508    independent=-0.4615267785868508
+PASS  net_revenue_per_visitor / control                          app=1.4018514733435532     independent=1.4018514733435532
+PASS  net_revenue_per_visitor / variant_a                        app=1.908795875567983      independent=1.908795875567983
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.36162490239805345    independent=0.36162490239805345
+PASS  net_revenue_per_visitor / variant_b                        app=1.4374761665830407     independent=1.4374761665830407
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.02541260177479365    independent=0.02541260177479365
+PASS  net_revenue_per_visitor / variant_c                        app=1.3892727272727272     independent=1.3892727272727272
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.008972952063762106  independent=-0.008972952063762106
+
+=== demo-data.csv  range: 2026-11-05 .. 2026-11-05 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=3269                   independent=3269
+PASS  visitors / variant_a                                       app=2907                   independent=2907
+PASS  visitors / variant_a lift vs control                       app=-0.11073722851024778   independent=-0.11073722851024778
+PASS  visitors / variant_b                                       app=4442                   independent=4442
+PASS  visitors / variant_b lift vs control                       app=0.3588253288467421     independent=0.3588253288467421
+PASS  visitors / variant_c                                       app=5203                   independent=5203
+PASS  visitors / variant_c lift vs control                       app=0.5916182318751911     independent=0.5916182318751911
+PASS  orders / control                                           app=90                     independent=90
+PASS  orders / variant_a                                         app=76                     independent=76
+PASS  orders / variant_a lift vs control                         app=-0.15555555555555556   independent=-0.15555555555555556
+PASS  orders / variant_b                                         app=105                    independent=105
+PASS  orders / variant_b lift vs control                         app=0.16666666666666666    independent=0.16666666666666666
+PASS  orders / variant_c                                         app=135                    independent=135
+PASS  orders / variant_c lift vs control                         app=0.5                    independent=0.5
+PASS  conversion_rate / control                                  app=0.027531355154481494   independent=0.027531355154481494
+PASS  conversion_rate / variant_a                                app=0.026143790849673203   independent=0.026143790849673203
+PASS  conversion_rate / variant_a lift vs control                app=-0.05039941902687002   independent=-0.05039941902687002
+PASS  conversion_rate / variant_a p-value                        app=0.7364587049858935     independent=0.7364585700923705
+PASS  conversion_rate / variant_b                                app=0.02363800090049527    independent=0.02363800090049527
+PASS  conversion_rate / variant_b lift vs control                app=-0.1414152784031218    independent=-0.1414152784031218
+PASS  conversion_rate / variant_b p-value                        app=0.28186855121400023    independent=0.28186847708357776
+PASS  conversion_rate / variant_c                                app=0.025946569286949838   independent=0.025946569286949838
+PASS  conversion_rate / variant_c lift vs control                app=-0.057562944455122035  independent=-0.057562944455122035
+PASS  conversion_rate / variant_c p-value                        app=0.6587569478963982     independent=0.6587568884164923
+PASS  revenue / control                                          app=6115.03                independent=6115.03
+PASS  revenue / variant_a                                        app=4148.7                 independent=4148.7
+PASS  revenue / variant_a lift vs control                        app=-0.3215568852483144    independent=-0.3215568852483144
+PASS  revenue / variant_b                                        app=6895.96                independent=6895.96
+PASS  revenue / variant_b lift vs control                        app=0.12770665066238437    independent=0.12770665066238437
+PASS  revenue / variant_c                                        app=7079.23                independent=7079.23
+PASS  revenue / variant_c lift vs control                        app=0.15767706781487578    independent=0.15767706781487578
+PASS  aov / control                                              app=67.94477777777777      independent=67.94477777777777
+PASS  aov / variant_a                                            app=54.58815789473684      independent=54.58815789473684
+PASS  aov / variant_a lift vs control                            app=-0.19658052200458284   independent=-0.19658052200458284
+PASS  aov / variant_b                                            app=65.67580952380952      independent=65.67580952380952
+PASS  aov / variant_b lift vs control                            app=-0.03339429943224201   independent=-0.03339429943224201
+PASS  aov / variant_c                                            app=52.43874074074074      independent=52.43874074074074
+PASS  aov / variant_c lift vs control                            app=-0.22821528812341607   independent=-0.22821528812341607
+PASS  revenue_per_visitor / control                              app=1.8706118078923217     independent=1.8706118078923217
+PASS  revenue_per_visitor / variant_a                            app=1.427141382868937      independent=1.427141382868937
+PASS  revenue_per_visitor / variant_a lift vs control            app=-0.23707239693042303   independent=-0.23707239693042303
+PASS  revenue_per_visitor / variant_b                            app=1.5524448446645656     independent=1.5524448446645656
+PASS  revenue_per_visitor / variant_b lift vs control            app=-0.17008711368407595   independent=-0.17008711368407595
+PASS  revenue_per_visitor / variant_c                            app=1.3606054199500288     independent=1.3606054199500288
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.2726414886244803    independent=-0.2726414886244803
+PASS  refund_rate / control                                      app=0.06666666666666667    independent=0.06666666666666667
+PASS  refund_rate / variant_a                                    app=0.039473684210526314   independent=0.039473684210526314
+PASS  refund_rate / variant_a lift vs control                    app=-0.4078947368421053    independent=-0.4078947368421053
+PASS  refund_rate / variant_b                                    app=0.01904761904761905    independent=0.01904761904761905
+PASS  refund_rate / variant_b lift vs control                    app=-0.7142857142857143    independent=-0.7142857142857143
+PASS  refund_rate / variant_c                                    app=0.06666666666666667    independent=0.06666666666666667
+PASS  refund_rate / variant_c lift vs control                    app=0                      independent=0
+PASS  net_revenue / control                                      app=5708.61                independent=5708.61
+PASS  net_revenue / variant_a                                    app=4017.45                independent=4017.45
+PASS  net_revenue / variant_a lift vs control                    app=-0.2962472475786575    independent=-0.2962472475786575
+PASS  net_revenue / variant_b                                    app=6774.43                independent=6774.43
+PASS  net_revenue / variant_b lift vs control                    app=0.18670394369207227    independent=0.18670394369207227
+PASS  net_revenue / variant_c                                    app=6610.41                independent=6610.41
+PASS  net_revenue / variant_c lift vs control                    app=0.1579719055952325     independent=0.1579719055952325
+PASS  net_revenue_per_visitor / control                          app=1.7462863260936066     independent=1.7462863260936066
+PASS  net_revenue_per_visitor / variant_a                        app=1.3819917440660474     independent=1.3819917440660474
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=-0.20861102591490588   independent=-0.20861102591490588
+PASS  net_revenue_per_visitor / variant_b                        app=1.525085547050878      independent=1.525085547050878
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=-0.12666924990333547   independent=-0.12666924990333547
+PASS  net_revenue_per_visitor / variant_c                        app=1.2704997117047856     independent=1.2704997117047856
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.2724562445914252    independent=-0.2724562445914252
+
+=== demo-data.csv  range: 2026-11-06 .. 2026-11-06 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=2008                   independent=2008
+PASS  visitors / variant_a                                       app=2434                   independent=2434
+PASS  visitors / variant_a lift vs control                       app=0.21215139442231076    independent=0.21215139442231076
+PASS  visitors / variant_b                                       app=4890                   independent=4890
+PASS  visitors / variant_b lift vs control                       app=1.4352589641434264     independent=1.4352589641434264
+PASS  visitors / variant_c                                       app=3087                   independent=3087
+PASS  visitors / variant_c lift vs control                       app=0.5373505976095617     independent=0.5373505976095617
+PASS  orders / control                                           app=45                     independent=45
+PASS  orders / variant_a                                         app=78                     independent=78
+PASS  orders / variant_a lift vs control                         app=0.7333333333333333     independent=0.7333333333333333
+PASS  orders / variant_b                                         app=132                    independent=132
+PASS  orders / variant_b lift vs control                         app=1.9333333333333333     independent=1.9333333333333333
+PASS  orders / variant_c                                         app=88                     independent=88
+PASS  orders / variant_c lift vs control                         app=0.9555555555555556     independent=0.9555555555555556
+PASS  conversion_rate / control                                  app=0.022410358565737053   independent=0.022410358565737053
+PASS  conversion_rate / variant_a                                app=0.03204601479046836    independent=0.03204601479046836
+PASS  conversion_rate / variant_a lift vs control                app=0.4299643933168993     independent=0.4299643933168993
+PASS  conversion_rate / variant_a p-value                        app=0.05142577247939961    independent=0.05142590990176377
+PASS  conversion_rate / variant_b                                app=0.026993865030674847   independent=0.026993865030674847
+PASS  conversion_rate / variant_b lift vs control                app=0.20452624403544645    independent=0.20452624403544645
+PASS  conversion_rate / variant_b p-value                        app=0.27409336117015215    independent=0.27409327629706093
+PASS  conversion_rate / variant_c                                app=0.02850664075153871    independent=0.02850664075153871
+PASS  conversion_rate / variant_c lift vs control                app=0.2720296584242161     independent=0.2720296584242161
+PASS  conversion_rate / variant_c p-value                        app=0.1823275236357269     independent=0.18232739361240302
+PASS  revenue / control                                          app=2723.56                independent=2723.56
+PASS  revenue / variant_a                                        app=4377.03                independent=4377.03
+PASS  revenue / variant_a lift vs control                        app=0.6070987971625372     independent=0.6070987971625372
+PASS  revenue / variant_b                                        app=10163.85               independent=10163.85
+PASS  revenue / variant_b lift vs control                        app=2.7318252581180515     independent=2.7318252581180515
+PASS  revenue / variant_c                                        app=4674.48                independent=4674.48
+PASS  revenue / variant_c lift vs control                        app=0.7163124733804285     independent=0.7163124733804285
+PASS  aov / control                                              app=60.523555555555554     independent=60.523555555555554
+PASS  aov / variant_a                                            app=56.115769230769224     independent=56.115769230769224
+PASS  aov / variant_a lift vs control                            app=-0.0728276170216132    independent=-0.0728276170216132
+PASS  aov / variant_b                                            app=76.99886363636364      independent=76.99886363636364
+PASS  aov / variant_b lift vs control                            app=0.27221315617660846    independent=0.27221315617660846
+PASS  aov / variant_c                                            app=53.11909090909091      independent=53.11909090909091
+PASS  aov / variant_c lift vs control                            app=-0.12234021247591721   independent=-0.12234021247591721
+PASS  revenue_per_visitor / control                              app=1.3563545816733067     independent=1.3563545816733067
+PASS  revenue_per_visitor / variant_a                            app=1.7982867707477403     independent=1.7982867707477403
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.3258234941258731     independent=0.3258234941258731
+PASS  revenue_per_visitor / variant_b                            app=2.0784969325153373     independent=2.0784969325153373
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.532414134621891      independent=0.532414134621891
+PASS  revenue_per_visitor / variant_c                            app=1.5142468415937802     independent=1.5142468415937802
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.11640927973692917    independent=0.11640927973692917
+PASS  refund_rate / control                                      app=0.06666666666666667    independent=0.06666666666666667
+PASS  refund_rate / variant_a                                    app=0.05128205128205128    independent=0.05128205128205128
+PASS  refund_rate / variant_a lift vs control                    app=-0.23076923076923078   independent=-0.23076923076923078
+PASS  refund_rate / variant_b                                    app=0                      independent=0
+PASS  refund_rate / variant_b lift vs control                    app=-1                     independent=-1
+PASS  refund_rate / variant_c                                    app=0.06818181818181818    independent=0.06818181818181818
+PASS  refund_rate / variant_c lift vs control                    app=0.022727272727272665   independent=0.022727272727272665
+PASS  net_revenue / control                                      app=2552.0299999999997     independent=2552.0299999999997
+PASS  net_revenue / variant_a                                    app=4171.61                independent=4171.61
+PASS  net_revenue / variant_a lift vs control                    app=0.6346242011261624     independent=0.6346242011261624
+PASS  net_revenue / variant_b                                    app=10163.85               independent=10163.85
+PASS  net_revenue / variant_b lift vs control                    app=2.982653025238732      independent=2.982653025238732
+PASS  net_revenue / variant_c                                    app=4382.57                independent=4382.57
+PASS  net_revenue / variant_c lift vs control                    app=0.7172878061778272     independent=0.7172878061778272
+PASS  net_revenue_per_visitor / control                          app=1.2709312749003983     independent=1.2709312749003983
+PASS  net_revenue_per_visitor / variant_a                        app=1.7138907148726374     independent=1.7138907148726374
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.34853138696028513    independent=0.34853138696028513
+PASS  net_revenue_per_visitor / variant_b                        app=2.0784969325153373     independent=2.0784969325153373
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.6354125306092788     independent=0.6354125306092788
+PASS  net_revenue_per_visitor / variant_c                        app=1.419685779073534      independent=1.419685779073534
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=0.11704370418045892    independent=0.11704370418045892
+
+=== demo-data.csv  range: 2026-11-07 .. 2026-11-07 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=3095                   independent=3095
+PASS  visitors / variant_a                                       app=2514                   independent=2514
+PASS  visitors / variant_a lift vs control                       app=-0.1877221324717286    independent=-0.1877221324717286
+PASS  visitors / variant_b                                       app=4155                   independent=4155
+PASS  visitors / variant_b lift vs control                       app=0.34248788368336025    independent=0.34248788368336025
+PASS  visitors / variant_c                                       app=5858                   independent=5858
+PASS  visitors / variant_c lift vs control                       app=0.892730210016155      independent=0.892730210016155
+PASS  orders / control                                           app=83                     independent=83
+PASS  orders / variant_a                                         app=78                     independent=78
+PASS  orders / variant_a lift vs control                         app=-0.060240963855421686  independent=-0.060240963855421686
+PASS  orders / variant_b                                         app=90                     independent=90
+PASS  orders / variant_b lift vs control                         app=0.08433734939759036    independent=0.08433734939759036
+PASS  orders / variant_c                                         app=0                      independent=0
+PASS  orders / variant_c lift vs control                         app=-1                     independent=-1
+PASS  conversion_rate / control                                  app=0.026817447495961228   independent=0.026817447495961228
+PASS  conversion_rate / variant_a                                app=0.031026252983293555   independent=0.031026252983293555
+PASS  conversion_rate / variant_a lift vs control                app=0.15694280702763314    independent=0.15694280702763314
+PASS  conversion_rate / variant_a p-value                        app=0.34782234313803007    independent=0.347822371624793
+PASS  conversion_rate / variant_b                                app=0.021660649819494584   independent=0.021660649819494584
+PASS  conversion_rate / variant_b lift vs control                app=-0.19229263624896703   independent=-0.19229263624896703
+PASS  conversion_rate / variant_b p-value                        app=0.15472448892911017    independent=0.1547243896323267
+PASS  conversion_rate / variant_c                                app=0                      independent=0
+PASS  conversion_rate / variant_c lift vs control                app=-1                     independent=-1
+PASS  conversion_rate / variant_c p-value                        app=null                   independent=null
+PASS  revenue / control                                          app=5111.82                independent=5111.82
+PASS  revenue / variant_a                                        app=4838.61                independent=4838.61
+PASS  revenue / variant_a lift vs control                        app=-0.0534467176074275    independent=-0.0534467176074275
+PASS  revenue / variant_b                                        app=6538.35                independent=6538.35
+PASS  revenue / variant_b lift vs control                        app=0.2790649905513106     independent=0.2790649905513106
+PASS  revenue / variant_c                                        app=0                      independent=0
+PASS  revenue / variant_c lift vs control                        app=-1                     independent=-1
+PASS  aov / control                                              app=61.58819277108434      independent=61.58819277108434
+PASS  aov / variant_a                                            app=62.03346153846154      independent=62.03346153846154
+PASS  aov / variant_a lift vs control                            app=0.007229774853634838   independent=0.007229774853634838
+PASS  aov / variant_b                                            app=72.64833333333334      independent=72.64833333333334
+PASS  aov / variant_b lift vs control                            app=0.17958215795287535    independent=0.17958215795287535
+PASS  aov / variant_c                                            app=null                   independent=null
+PASS  aov / variant_c lift vs control                            app=null                   independent=null
+PASS  revenue_per_visitor / control                              app=1.651638126009693      independent=1.651638126009693
+PASS  revenue_per_visitor / variant_a                            app=1.9246658711217182     independent=1.9246658711217182
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.16530724304097516    independent=0.16530724304097516
+PASS  revenue_per_visitor / variant_b                            app=1.5736101083032492     independent=1.5736101083032492
+PASS  revenue_per_visitor / variant_b lift vs control            app=-0.047242804872128466  independent=-0.047242804872128466
+PASS  revenue_per_visitor / variant_c                            app=0                      independent=0
+PASS  revenue_per_visitor / variant_c lift vs control            app=-1                     independent=-1
+PASS  refund_rate / control                                      app=0.03614457831325301    independent=0.03614457831325301
+PASS  refund_rate / variant_a                                    app=0.05128205128205128    independent=0.05128205128205128
+PASS  refund_rate / variant_a lift vs control                    app=0.4188034188034188     independent=0.4188034188034188
+PASS  refund_rate / variant_b                                    app=0.03333333333333333    independent=0.03333333333333333
+PASS  refund_rate / variant_b lift vs control                    app=-0.07777777777777775   independent=-0.07777777777777775
+PASS  refund_rate / variant_c                                    app=null                   independent=null
+PASS  refund_rate / variant_c lift vs control                    app=null                   independent=null
+PASS  net_revenue / control                                      app=4932.74                independent=4932.74
+PASS  net_revenue / variant_a                                    app=4626.009999999999      independent=4626.009999999999
+PASS  net_revenue / variant_a lift vs control                    app=-0.062182478703519846  independent=-0.062182478703519846
+PASS  net_revenue / variant_b                                    app=6344.620000000001      independent=6344.620000000001
+PASS  net_revenue / variant_b lift vs control                    app=0.286226316408325      independent=0.286226316408325
+PASS  net_revenue / variant_c                                    app=0                      independent=0
+PASS  net_revenue / variant_c lift vs control                    app=-1                     independent=-1
+PASS  net_revenue_per_visitor / control                          app=1.5937770597738288     independent=1.5937770597738288
+PASS  net_revenue_per_visitor / variant_a                        app=1.840099443118536      independent=1.840099443118536
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.15455259682283454    independent=0.15455259682283454
+PASS  net_revenue_per_visitor / variant_b                        app=1.5269843561973528     independent=1.5269843561973528
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=-0.04190843579211412   independent=-0.04190843579211412
+PASS  net_revenue_per_visitor / variant_c                        app=0                      independent=0
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-1                     independent=-1
+
+=== demo-data.csv  range: 2026-11-08 .. 2026-11-08 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=2261                   independent=2261
+PASS  visitors / variant_a                                       app=4213                   independent=4213
+PASS  visitors / variant_a lift vs control                       app=0.8633348076072535     independent=0.8633348076072535
+PASS  visitors / variant_b                                       app=3517                   independent=3517
+PASS  visitors / variant_b lift vs control                       app=0.5555064130915525     independent=0.5555064130915525
+PASS  visitors / variant_c                                       app=3097                   independent=3097
+PASS  visitors / variant_c lift vs control                       app=0.3697478991596639     independent=0.3697478991596639
+PASS  orders / control                                           app=49                     independent=49
+PASS  orders / variant_a                                         app=124                    independent=124
+PASS  orders / variant_a lift vs control                         app=1.530612244897959      independent=1.530612244897959
+PASS  orders / variant_b                                         app=87                     independent=87
+PASS  orders / variant_b lift vs control                         app=0.7755102040816326     independent=0.7755102040816326
+PASS  orders / variant_c                                         app=95                     independent=95
+PASS  orders / variant_c lift vs control                         app=0.9387755102040817     independent=0.9387755102040817
+PASS  conversion_rate / control                                  app=0.021671826625386997   independent=0.021671826625386997
+PASS  conversion_rate / variant_a                                app=0.029432708283883217   independent=0.029432708283883217
+PASS  conversion_rate / variant_a lift vs control                app=0.3581092536706113     independent=0.3581092536706113
+PASS  conversion_rate / variant_a p-value                        app=0.06490200344871       independent=0.06490212309752241
+PASS  conversion_rate / variant_b                                app=0.024736991754336083   independent=0.024736991754336083
+PASS  conversion_rate / variant_b lift vs control                app=0.14143547666436496    independent=0.14143547666436496
+PASS  conversion_rate / variant_b p-value                        app=0.4532214396960903     independent=0.45322157549559083
+PASS  conversion_rate / variant_c                                app=0.03067484662576687    independent=0.03067484662576687
+PASS  conversion_rate / variant_c lift vs control                app=0.41542506573181415    independent=0.41542506573181415
+PASS  conversion_rate / variant_c p-value                        app=0.04416331057943035    independent=0.04416344805671679
+PASS  revenue / control                                          app=2795.16                independent=2795.16
+PASS  revenue / variant_a                                        app=8000.59                independent=8000.59
+PASS  revenue / variant_a lift vs control                        app=1.8623012636128167     independent=1.8623012636128167
+PASS  revenue / variant_b                                        app=6319.36                independent=6319.36
+PASS  revenue / variant_b lift vs control                        app=1.2608222785099958     independent=1.2608222785099958
+PASS  revenue / variant_c                                        app=5292.13                independent=5292.13
+PASS  revenue / variant_c lift vs control                        app=0.8933191659869204     independent=0.8933191659869204
+PASS  aov / control                                              app=57.04408163265306      independent=57.04408163265306
+PASS  aov / variant_a                                            app=64.52088709677419      independent=64.52088709677419
+PASS  aov / variant_a lift vs control                            app=0.13107066062119352    independent=0.13107066062119352
+PASS  aov / variant_b                                            app=72.63632183908045      independent=72.63632183908045
+PASS  aov / variant_b lift vs control                            app=0.27333668559758373    independent=0.27333668559758373
+PASS  aov / variant_c                                            app=55.706631578947366     independent=55.706631578947366
+PASS  aov / variant_c lift vs control                            app=-0.02344590385937801   independent=-0.02344590385937801
+PASS  revenue_per_visitor / control                              app=1.2362494471472798     independent=1.2362494471472798
+PASS  revenue_per_visitor / variant_a                            app=1.8990244481367198     independent=1.8990244481367198
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.5361175307449749     independent=0.5361175307449749
+PASS  revenue_per_visitor / variant_b                            app=1.7968040943986352     independent=1.7968040943986352
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.4534316666793009     independent=0.4534316666793009
+PASS  revenue_per_visitor / variant_c                            app=1.708792379722312      independent=1.708792379722312
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.3822391457205125     independent=0.3822391457205125
+PASS  refund_rate / control                                      app=0.061224489795918366   independent=0.061224489795918366
+PASS  refund_rate / variant_a                                    app=0.04838709677419355    independent=0.04838709677419355
+PASS  refund_rate / variant_a lift vs control                    app=-0.20967741935483872   independent=-0.20967741935483872
+PASS  refund_rate / variant_b                                    app=0.034482758620689655   independent=0.034482758620689655
+PASS  refund_rate / variant_b lift vs control                    app=-0.4367816091954023    independent=-0.4367816091954023
+PASS  refund_rate / variant_c                                    app=0.06315789473684211    independent=0.06315789473684211
+PASS  refund_rate / variant_c lift vs control                    app=0.03157894736842111    independent=0.03157894736842111
+PASS  net_revenue / control                                      app=2649.48                independent=2649.48
+PASS  net_revenue / variant_a                                    app=7629.64                independent=7629.64
+PASS  net_revenue / variant_a lift vs control                    app=1.8796745021664627     independent=1.8796745021664627
+PASS  net_revenue / variant_b                                    app=6135.66                independent=6135.66
+PASS  net_revenue / variant_b lift vs control                    app=1.3157978169301145     independent=1.3157978169301145
+PASS  net_revenue / variant_c                                    app=4965.02                independent=4965.02
+PASS  net_revenue / variant_c lift vs control                    app=0.8739601733170284     independent=0.8739601733170284
+PASS  net_revenue_per_visitor / control                          app=1.1718177797434763     independent=1.1718177797434763
+PASS  net_revenue_per_visitor / variant_a                        app=1.8109755518632804     independent=1.8109755518632804
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.5454412649889325     independent=0.5454412649889325
+PASS  net_revenue_per_visitor / variant_b                        app=1.7445720784759737     independent=1.7445720784759737
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.48877420076172556    independent=0.48877420076172556
+PASS  net_revenue_per_visitor / variant_c                        app=1.6031708104617373     independent=1.6031708104617373
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=0.3681058934032293     independent=0.3681058934032293
+
+=== demo-data.csv  range: 2026-11-09 .. 2026-11-09 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4773                   independent=4773
+PASS  visitors / variant_a                                       app=3166                   independent=3166
+PASS  visitors / variant_a lift vs control                       app=-0.33668552273203434   independent=-0.33668552273203434
+PASS  visitors / variant_b                                       app=5186                   independent=5186
+PASS  visitors / variant_b lift vs control                       app=0.08652838885397025    independent=0.08652838885397025
+PASS  visitors / variant_c                                       app=2612                   independent=2612
+PASS  visitors / variant_c lift vs control                       app=-0.4527550806620574    independent=-0.4527550806620574
+PASS  orders / control                                           app=136                    independent=136
+PASS  orders / variant_a                                         app=96                     independent=96
+PASS  orders / variant_a lift vs control                         app=-0.29411764705882354   independent=-0.29411764705882354
+PASS  orders / variant_b                                         app=114                    independent=114
+PASS  orders / variant_b lift vs control                         app=-0.16176470588235295   independent=-0.16176470588235295
+PASS  orders / variant_c                                         app=75                     independent=75
+PASS  orders / variant_c lift vs control                         app=-0.4485294117647059    independent=-0.4485294117647059
+PASS  conversion_rate / control                                  app=0.028493609888958726   independent=0.028493609888958726
+PASS  conversion_rate / variant_a                                app=0.030322173089071383   independent=0.030322173089071383
+PASS  conversion_rate / variant_a lift vs control                app=0.06417450113336555    independent=0.06417450113336555
+PASS  conversion_rate / variant_a p-value                        app=0.6357496677920143     independent=0.6357496422022155
+PASS  conversion_rate / variant_b                                app=0.021982259930582337   independent=0.021982259930582337
+PASS  conversion_rate / variant_b lift vs control                app=-0.22851965699507723   independent=-0.22851965699507723
+PASS  conversion_rate / variant_b p-value                        app=0.037979532353751067   independent=0.0379796622145121
+PASS  conversion_rate / variant_c                                app=0.02871362940275651    independent=0.02871362940275651
+PASS  conversion_rate / variant_c lift vs control                app=0.0077217142599766385  independent=0.0077217142599766385
+PASS  conversion_rate / variant_c p-value                        app=0.9567261836287422     independent=0.9567263207012735
+PASS  revenue / control                                          app=9099.52                independent=9099.52
+PASS  revenue / variant_a                                        app=5973.93                independent=5973.93
+PASS  revenue / variant_a lift vs control                        app=-0.34348954670136445   independent=-0.34348954670136445
+PASS  revenue / variant_b                                        app=8844.28                independent=8844.28
+PASS  revenue / variant_b lift vs control                        app=-0.02804983119988744   independent=-0.02804983119988744
+PASS  revenue / variant_c                                        app=4731.33                independent=4731.33
+PASS  revenue / variant_c lift vs control                        app=-0.4800462002391335    independent=-0.4800462002391335
+PASS  aov / control                                              app=66.90823529411765      independent=66.90823529411765
+PASS  aov / variant_a                                            app=62.228437500000005     independent=62.228437500000005
+PASS  aov / variant_a lift vs control                            app=-0.06994352449359956   independent=-0.06994352449359956
+PASS  aov / variant_b                                            app=77.58140350877194      independent=77.58140350877194
+PASS  aov / variant_b lift vs control                            app=0.15951949962118708    independent=0.15951949962118708
+PASS  aov / variant_c                                            app=63.0844                independent=63.0844
+PASS  aov / variant_c lift vs control                            app=-0.057150443100295344  independent=-0.057150443100295344
+PASS  revenue_per_visitor / control                              app=1.906457154829248      independent=1.906457154829248
+PASS  revenue_per_visitor / variant_a                            app=1.8869014529374606     independent=1.8869014529374606
+PASS  revenue_per_visitor / variant_a lift vs control            app=-0.010257614152120223  independent=-0.010257614152120223
+PASS  revenue_per_visitor / variant_b                            app=1.7054145777092173     independent=1.7054145777092173
+PASS  revenue_per_visitor / variant_b lift vs control            app=-0.10545349871135026   independent=-0.10545349871135026
+PASS  revenue_per_visitor / variant_c                            app=1.8113820826952527     independent=1.8113820826952527
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.049870028231770384  independent=-0.049870028231770384
+PASS  refund_rate / control                                      app=0.058823529411764705   independent=0.058823529411764705
+PASS  refund_rate / variant_a                                    app=0.041666666666666664   independent=0.041666666666666664
+PASS  refund_rate / variant_a lift vs control                    app=-0.2916666666666667    independent=-0.2916666666666667
+PASS  refund_rate / variant_b                                    app=0.02631578947368421    independent=0.02631578947368421
+PASS  refund_rate / variant_b lift vs control                    app=-0.5526315789473685    independent=-0.5526315789473685
+PASS  refund_rate / variant_c                                    app=0.04                   independent=0.04
+PASS  refund_rate / variant_c lift vs control                    app=-0.31999999999999995   independent=-0.31999999999999995
+PASS  net_revenue / control                                      app=8592.83                independent=8592.83
+PASS  net_revenue / variant_a                                    app=5725.570000000001      independent=5725.570000000001
+PASS  net_revenue / variant_a lift vs control                    app=-0.33368052201661147   independent=-0.33368052201661147
+PASS  net_revenue / variant_b                                    app=8655.01                independent=8655.01
+PASS  net_revenue / variant_b lift vs control                    app=0.00723626558421385    independent=0.00723626558421385
+PASS  net_revenue / variant_c                                    app=4542.74                independent=4542.74
+PASS  net_revenue / variant_c lift vs control                    app=-0.4713336584105586    independent=-0.4713336584105586
+PASS  net_revenue_per_visitor / control                          app=1.8002996019275088     independent=1.8002996019275088
+PASS  net_revenue_per_visitor / variant_a                        app=1.8084554643082755     independent=1.8084554643082755
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.004530280611090817   independent=0.004530280611090817
+PASS  net_revenue_per_visitor / variant_b                        app=1.6689182414192056     independent=1.6689182414192056
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=-0.07297749794958484   independent=-0.07297749794958484
+PASS  net_revenue_per_visitor / variant_c                        app=1.7391807044410412     independent=1.7391807044410412
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.033949292340580445  independent=-0.033949292340580445
+
+=== demo-data.csv  range: 2026-11-10 .. 2026-11-10 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4689                   independent=4689
+PASS  visitors / variant_a                                       app=4658                   independent=4658
+PASS  visitors / variant_a lift vs control                       app=-0.006611217743655364  independent=-0.006611217743655364
+PASS  visitors / variant_b                                       app=5210                   independent=5210
+PASS  visitors / variant_b lift vs control                       app=0.1111111111111111     independent=0.1111111111111111
+PASS  visitors / variant_c                                       app=5034                   independent=5034
+PASS  visitors / variant_c lift vs control                       app=0.07357645553422905    independent=0.07357645553422905
+PASS  orders / control                                           app=115                    independent=115
+PASS  orders / variant_a                                         app=115                    independent=115
+PASS  orders / variant_a lift vs control                         app=0                      independent=0
+PASS  orders / variant_b                                         app=118                    independent=118
+PASS  orders / variant_b lift vs control                         app=0.02608695652173913    independent=0.02608695652173913
+PASS  orders / variant_c                                         app=132                    independent=132
+PASS  orders / variant_c lift vs control                         app=0.14782608695652175    independent=0.14782608695652175
+PASS  conversion_rate / control                                  app=0.02452548517807635    independent=0.02452548517807635
+PASS  conversion_rate / variant_a                                app=0.024688707599828254   independent=0.024688707599828254
+PASS  conversion_rate / variant_a lift vs control                app=0.006655216831258122   independent=0.006655216831258122
+PASS  conversion_rate / variant_a p-value                        app=0.9593818913705674     independent=0.9593820264808222
+PASS  conversion_rate / variant_b                                app=0.022648752399232246   independent=0.022648752399232246
+PASS  conversion_rate / variant_b lift vs control                app=-0.07652173913043477   independent=-0.07652173913043477
+PASS  conversion_rate / variant_b p-value                        app=0.5385727494265815     independent=0.538572855523711
+PASS  conversion_rate / variant_c                                app=0.026221692491060787   independent=0.026221692491060787
+PASS  conversion_rate / variant_c lift vs control                app=0.06916100948333942    independent=0.06916100948333942
+PASS  conversion_rate / variant_c p-value                        app=0.5953168299947378     independent=0.5953168655116363
+PASS  revenue / control                                          app=7636.13                independent=7636.13
+PASS  revenue / variant_a                                        app=6499.09                independent=6499.09
+PASS  revenue / variant_a lift vs control                        app=-0.14890265095015406   independent=-0.14890265095015406
+PASS  revenue / variant_b                                        app=8925.68                independent=8925.68
+PASS  revenue / variant_b lift vs control                        app=0.16887480962215157    independent=0.16887480962215157
+PASS  revenue / variant_c                                        app=7326.93                independent=7326.93
+PASS  revenue / variant_c lift vs control                        app=-0.04049171504413883   independent=-0.04049171504413883
+PASS  aov / control                                              app=66.40113043478262      independent=66.40113043478262
+PASS  aov / variant_a                                            app=56.51382608695652      independent=56.51382608695652
+PASS  aov / variant_a lift vs control                            app=-0.14890265095015418   independent=-0.14890265095015418
+PASS  aov / variant_b                                            app=75.6413559322034       independent=75.6413559322034
+PASS  aov / variant_b lift vs control                            app=0.13915765344531716    independent=0.13915765344531716
+PASS  aov / variant_c                                            app=55.507045454545455     independent=55.507045454545455
+PASS  aov / variant_c lift vs control                            app=-0.16406475174299984   independent=-0.16406475174299984
+PASS  revenue_per_visitor / control                              app=1.6285199402857753     independent=1.6285199402857753
+PASS  revenue_per_visitor / variant_a                            app=1.3952533276084156     independent=1.3952533276084156
+PASS  revenue_per_visitor / variant_a lift vs control            app=-0.1432384135477185    independent=-0.1432384135477185
+PASS  revenue_per_visitor / variant_b                            app=1.7131823416506717     independent=1.7131823416506717
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.051987328659936306   independent=0.051987328659936306
+PASS  revenue_per_visitor / variant_c                            app=1.4554886769964244     independent=1.4554886769964244
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.10625062611083971   independent=-0.10625062611083971
+PASS  refund_rate / control                                      app=0.06086956521739131    independent=0.06086956521739131
+PASS  refund_rate / variant_a                                    app=0.043478260869565216   independent=0.043478260869565216
+PASS  refund_rate / variant_a lift vs control                    app=-0.28571428571428575   independent=-0.28571428571428575
+PASS  refund_rate / variant_b                                    app=0                      independent=0
+PASS  refund_rate / variant_b lift vs control                    app=-1                     independent=-1
+PASS  refund_rate / variant_c                                    app=0.045454545454545456   independent=0.045454545454545456
+PASS  refund_rate / variant_c lift vs control                    app=-0.2532467532467533    independent=-0.2532467532467533
+PASS  net_revenue / control                                      app=7228.08                independent=7228.08
+PASS  net_revenue / variant_a                                    app=6244.72                independent=6244.72
+PASS  net_revenue / variant_a lift vs control                    app=-0.13604719372226093   independent=-0.13604719372226093
+PASS  net_revenue / variant_b                                    app=8925.68                independent=8925.68
+PASS  net_revenue / variant_b lift vs control                    app=0.2348618166926764     independent=0.2348618166926764
+PASS  net_revenue / variant_c                                    app=7044.96                independent=7044.96
+PASS  net_revenue / variant_c lift vs control                    app=-0.025334528671514412  independent=-0.025334528671514412
+PASS  net_revenue_per_visitor / control                          app=1.541497120921305      independent=1.541497120921305
+PASS  net_revenue_per_visitor / variant_a                        app=1.3406440532417347     independent=1.3406440532417347
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=-0.1302974004645086    independent=-0.1302974004645086
+PASS  net_revenue_per_visitor / variant_b                        app=1.7131823416506717     independent=1.7131823416506717
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.11137563502340875    independent=0.11137563502340875
+PASS  net_revenue_per_visitor / variant_c                        app=1.3994755661501788     independent=1.3994755661501788
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.0921322218793665    independent=-0.0921322218793665
+
+=== demo-data.csv  range: 2026-11-11 .. 2026-11-11 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4665                   independent=4665
+PASS  visitors / variant_a                                       app=5258                   independent=5258
+PASS  visitors / variant_a lift vs control                       app=0.12711682743837086    independent=0.12711682743837086
+PASS  visitors / variant_b                                       app=5935                   independent=5935
+PASS  visitors / variant_b lift vs control                       app=0.2722400857449089     independent=0.2722400857449089
+PASS  visitors / variant_c                                       app=2029                   independent=2029
+PASS  visitors / variant_c lift vs control                       app=-0.565058949624866     independent=-0.565058949624866
+PASS  orders / control                                           app=113                    independent=113
+PASS  orders / variant_a                                         app=146                    independent=146
+PASS  orders / variant_a lift vs control                         app=0.2920353982300885     independent=0.2920353982300885
+PASS  orders / variant_b                                         app=159                    independent=159
+PASS  orders / variant_b lift vs control                         app=0.40707964601769914    independent=0.40707964601769914
+PASS  orders / variant_c                                         app=48                     independent=48
+PASS  orders / variant_c lift vs control                         app=-0.5752212389380531    independent=-0.5752212389380531
+PASS  conversion_rate / control                                  app=0.02422293676312969    independent=0.02422293676312969
+PASS  conversion_rate / variant_a                                app=0.027767211867630277   independent=0.027767211867630277
+PASS  conversion_rate / variant_a lift vs control                app=0.14631896780969242    independent=0.14631896780969242
+PASS  conversion_rate / variant_a p-value                        app=0.2690555922322564     independent=0.2690555007486455
+PASS  conversion_rate / variant_b                                app=0.02679022746419545    independent=0.02679022746419545
+PASS  conversion_rate / variant_b lift vs control                app=0.10598593911921925    independent=0.10598593911921925
+PASS  conversion_rate / variant_b p-value                        app=0.40665374413605737    independent=0.4066538492193914
+PASS  conversion_rate / variant_c                                app=0.02365697387875801    independent=0.02365697387875801
+PASS  conversion_rate / variant_c lift vs control                app=-0.02336475093445917   independent=-0.02336475093445917
+PASS  conversion_rate / variant_c p-value                        app=0.889522510245423      independent=0.88952256423801
+PASS  revenue / control                                          app=6996.18                independent=6996.18
+PASS  revenue / variant_a                                        app=8464.48                independent=8464.48
+PASS  revenue / variant_a lift vs control                        app=0.20987167282717129    independent=0.20987167282717129
+PASS  revenue / variant_b                                        app=11868.73               independent=11868.73
+PASS  revenue / variant_b lift vs control                        app=0.6964586388572048     independent=0.6964586388572048
+PASS  revenue / variant_c                                        app=2957.22                independent=2957.22
+PASS  revenue / variant_c lift vs control                        app=-0.5773093316638509    independent=-0.5773093316638509
+PASS  aov / control                                              app=61.91309734513275      independent=61.91309734513275
+PASS  aov / variant_a                                            app=57.975890410958904     independent=57.975890410958904
+PASS  aov / variant_a lift vs control                            app=-0.06359247240088796   independent=-0.06359247240088796
+PASS  aov / variant_b                                            app=74.64610062893081      independent=74.64610062893081
+PASS  aov / variant_b lift vs control                            app=0.20565928421927124    independent=0.20565928421927124
+PASS  aov / variant_c                                            app=61.60874999999999      independent=61.60874999999999
+PASS  aov / variant_c lift vs control                            app=-0.004915718291982373  independent=-0.004915718291982373
+PASS  revenue_per_visitor / control                              app=1.4997170418006431     independent=1.4997170418006431
+PASS  revenue_per_visitor / variant_a                            app=1.6098288322556105     independent=1.6098288322556105
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.07342171048664022    independent=0.07342171048664022
+PASS  revenue_per_visitor / variant_b                            app=1.9997860151642797     independent=1.9997860151642797
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.33344221571505656    independent=0.33344221571505656
+PASS  revenue_per_visitor / variant_c                            app=1.4574765894529325     independent=1.4574765894529325
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.028165614692885303  independent=-0.028165614692885303
+PASS  refund_rate / control                                      app=0.04424778761061947    independent=0.04424778761061947
+PASS  refund_rate / variant_a                                    app=0.0410958904109589     independent=0.0410958904109589
+PASS  refund_rate / variant_a lift vs control                    app=-0.07123287671232881   independent=-0.07123287671232881
+PASS  refund_rate / variant_b                                    app=0.031446540880503145   independent=0.031446540880503145
+PASS  refund_rate / variant_b lift vs control                    app=-0.2893081761006289    independent=-0.2893081761006289
+PASS  refund_rate / variant_c                                    app=0.0625                 independent=0.0625
+PASS  refund_rate / variant_c lift vs control                    app=0.41250000000000003    independent=0.41250000000000003
+PASS  net_revenue / control                                      app=6699.35                independent=6699.35
+PASS  net_revenue / variant_a                                    app=8139.919999999999      independent=8139.919999999999
+PASS  net_revenue / variant_a lift vs control                    app=0.2150313090075901     independent=0.2150313090075901
+PASS  net_revenue / variant_b                                    app=11566.939999999999     independent=11566.939999999999
+PASS  net_revenue / variant_b lift vs control                    app=0.7265764589101925     independent=0.7265764589101925
+PASS  net_revenue / variant_c                                    app=2796.08                independent=2796.08
+PASS  net_revenue / variant_c lift vs control                    app=-0.5826341361475368    independent=-0.5826341361475368
+PASS  net_revenue_per_visitor / control                          app=1.4360878885316186     independent=1.4360878885316186
+PASS  net_revenue_per_visitor / variant_a                        app=1.548101939901103      independent=1.548101939901103
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.07799944019026385    independent=0.07799944019026385
+PASS  net_revenue_per_visitor / variant_b                        app=1.9489368155012634     independent=1.9489368155012634
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.35711527899175183    independent=0.35711527899175183
+PASS  net_revenue_per_visitor / variant_c                        app=1.378058156727452      independent=1.378058156727452
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.040408203611759     independent=-0.040408203611759
+
+=== demo-data.csv  range: 2026-11-12 .. 2026-11-12 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4282                   independent=4282
+PASS  visitors / variant_a                                       app=3730                   independent=3730
+PASS  visitors / variant_a lift vs control                       app=-0.12891172349369454   independent=-0.12891172349369454
+PASS  visitors / variant_b                                       app=2738                   independent=2738
+PASS  visitors / variant_b lift vs control                       app=-0.36057916861279776   independent=-0.36057916861279776
+PASS  visitors / variant_c                                       app=4402                   independent=4402
+PASS  visitors / variant_c lift vs control                       app=0.02802428771602055    independent=0.02802428771602055
+PASS  orders / control                                           app=114                    independent=114
+PASS  orders / variant_a                                         app=111                    independent=111
+PASS  orders / variant_a lift vs control                         app=-0.02631578947368421   independent=-0.02631578947368421
+PASS  orders / variant_b                                         app=60                     independent=60
+PASS  orders / variant_b lift vs control                         app=-0.47368421052631576   independent=-0.47368421052631576
+PASS  orders / variant_c                                         app=118                    independent=118
+PASS  orders / variant_c lift vs control                         app=0.03508771929824561    independent=0.03508771929824561
+PASS  conversion_rate / control                                  app=0.026623073330219522   independent=0.026623073330219522
+PASS  conversion_rate / variant_a                                app=0.02975871313672922    independent=0.02975871313672922
+PASS  conversion_rate / variant_a lift vs control                app=0.11777903203047832    independent=0.11777903203047832
+PASS  conversion_rate / variant_a p-value                        app=0.39676169349247314    independent=0.3967617881829295
+PASS  conversion_rate / variant_b                                app=0.02191380569758948    independent=0.02191380569758948
+PASS  conversion_rate / variant_b lift vs control                app=-0.17688670178001614   independent=-0.17688670178001614
+PASS  conversion_rate / variant_b p-value                        app=0.2157708807243044     independent=0.2157707446308459
+PASS  conversion_rate / variant_c                                app=0.02680599727396638    independent=0.02680599727396638
+PASS  conversion_rate / variant_c lift vs control                app=0.006870880062491574   independent=0.006870880062491574
+PASS  conversion_rate / variant_c p-value                        app=0.9578503086558134     independent=0.9578504449752729
+PASS  revenue / control                                          app=7453.06                independent=7453.06
+PASS  revenue / variant_a                                        app=6525.27                independent=6525.27
+PASS  revenue / variant_a lift vs control                        app=-0.12448443994815551   independent=-0.12448443994815551
+PASS  revenue / variant_b                                        app=3857.39                independent=3857.39
+PASS  revenue / variant_b lift vs control                        app=-0.4824421110255385    independent=-0.4824421110255385
+PASS  revenue / variant_c                                        app=7408.03                independent=7408.03
+PASS  revenue / variant_c lift vs control                        app=-0.006041813697997957  independent=-0.006041813697997957
+PASS  aov / control                                              app=65.37771929824562      independent=65.37771929824562
+PASS  aov / variant_a                                            app=58.78621621621622      independent=58.78621621621622
+PASS  aov / variant_a lift vs control                            app=-0.10082185724405171   independent=-0.10082185724405171
+PASS  aov / variant_b                                            app=64.28983333333333      independent=64.28983333333333
+PASS  aov / variant_b lift vs control                            app=-0.016640010948523278  independent=-0.016640010948523278
+PASS  aov / variant_c                                            app=62.77991525423729      independent=62.77991525423729
+PASS  aov / variant_c lift vs control                            app=-0.03973531153874384   independent=-0.03973531153874384
+PASS  revenue_per_visitor / control                              app=1.7405558150397011     independent=1.7405558150397011
+PASS  revenue_per_visitor / variant_a                            app=1.749402144772118      independent=1.749402144772118
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.005082474032707222   independent=0.005082474032707222
+PASS  revenue_per_visitor / variant_b                            app=1.408834915997078      independent=1.408834915997078
+PASS  revenue_per_visitor / variant_b lift vs control            app=-0.19058331607427173   independent=-0.19058331607427173
+PASS  revenue_per_visitor / variant_c                            app=1.682878237164925      independent=1.682878237164925
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.03313744803608073   independent=-0.03313744803608073
+PASS  refund_rate / control                                      app=0.05263157894736842    independent=0.05263157894736842
+PASS  refund_rate / variant_a                                    app=0.04504504504504504    independent=0.04504504504504504
+PASS  refund_rate / variant_a lift vs control                    app=-0.14414414414414414   independent=-0.14414414414414414
+PASS  refund_rate / variant_b                                    app=0.016666666666666666   independent=0.016666666666666666
+PASS  refund_rate / variant_b lift vs control                    app=-0.6833333333333333    independent=-0.6833333333333333
+PASS  refund_rate / variant_c                                    app=0.07627118644067797    independent=0.07627118644067797
+PASS  refund_rate / variant_c lift vs control                    app=0.44915254237288155    independent=0.44915254237288155
+PASS  net_revenue / control                                      app=7093.51                independent=7093.51
+PASS  net_revenue / variant_a                                    app=6262.410000000001      independent=6262.410000000001
+PASS  net_revenue / variant_a lift vs control                    app=-0.1171634353091769    independent=-0.1171634353091769
+PASS  net_revenue / variant_b                                    app=3801.5                 independent=3801.5
+PASS  net_revenue / variant_b lift vs control                    app=-0.4640875955627045    independent=-0.4640875955627045
+PASS  net_revenue / variant_c                                    app=6925.45                independent=6925.45
+PASS  net_revenue / variant_c lift vs control                    app=-0.02369207909765411   independent=-0.02369207909765411
+PASS  net_revenue_per_visitor / control                          app=1.6565880429705746     independent=1.6565880429705746
+PASS  net_revenue_per_visitor / variant_a                        app=1.6789302949061664     independent=1.6789302949061664
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.013486908848821543   independent=0.013486908848821543
+PASS  net_revenue_per_visitor / variant_b                        app=1.3884222059897735     independent=1.3884222059897735
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=-0.16187840913057008   independent=-0.16187840913057008
+PASS  net_revenue_per_visitor / variant_c                        app=1.5732507950931394     independent=1.5732507950931394
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.05030656126673222   independent=-0.05030656126673222
+
+=== demo-data.csv  range: 2026-11-13 .. 2026-11-13 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=5712                   independent=5712
+PASS  visitors / variant_a                                       app=4653                   independent=4653
+PASS  visitors / variant_a lift vs control                       app=-0.18539915966386555   independent=-0.18539915966386555
+PASS  visitors / variant_b                                       app=3139                   independent=3139
+PASS  visitors / variant_b lift vs control                       app=-0.45045518207282914   independent=-0.45045518207282914
+PASS  visitors / variant_c                                       app=3638                   independent=3638
+PASS  visitors / variant_c lift vs control                       app=-0.3630952380952381    independent=-0.3630952380952381
+PASS  orders / control                                           app=131                    independent=131
+PASS  orders / variant_a                                         app=155                    independent=155
+PASS  orders / variant_a lift vs control                         app=0.183206106870229      independent=0.183206106870229
+PASS  orders / variant_b                                         app=68                     independent=68
+PASS  orders / variant_b lift vs control                         app=-0.48091603053435117   independent=-0.48091603053435117
+PASS  orders / variant_c                                         app=87                     independent=87
+PASS  orders / variant_c lift vs control                         app=-0.33587786259541985   independent=-0.33587786259541985
+PASS  conversion_rate / control                                  app=0.022934173669467785   independent=0.022934173669467785
+PASS  conversion_rate / variant_a                                app=0.03331184182248012    independent=0.03331184182248012
+PASS  conversion_rate / variant_a lift vs control                app=0.45249801900768294    independent=0.45249801900768294
+PASS  conversion_rate / variant_a p-value                        app=0.0013360917777771597  independent=0.0013359642518677717
+PASS  conversion_rate / variant_b                                app=0.02166294998407136    independent=0.02166294998407136
+PASS  conversion_rate / variant_b lift vs control                app=-0.05542923428232353   independent=-0.05542923428232353
+PASS  conversion_rate / variant_b p-value                        app=0.6995390315838228     independent=0.6995389220709893
+PASS  conversion_rate / variant_c                                app=0.023914238592633315   independent=0.023914238592633315
+PASS  conversion_rate / variant_c lift vs control                app=0.04273382321466797    independent=0.04273382321466797
+PASS  conversion_rate / variant_c p-value                        app=0.7594687666995967     independent=0.759468629249541
+PASS  revenue / control                                          app=8456.01                independent=8456.01
+PASS  revenue / variant_a                                        app=8982.82                independent=8982.82
+PASS  revenue / variant_a lift vs control                        app=0.06230006823549162    independent=0.06230006823549162
+PASS  revenue / variant_b                                        app=4501.01                independent=4501.01
+PASS  revenue / variant_b lift vs control                        app=-0.4677146786723289    independent=-0.4677146786723289
+PASS  revenue / variant_c                                        app=5270.35                independent=5270.35
+PASS  revenue / variant_c lift vs control                        app=-0.37673323470525694   independent=-0.37673323470525694
+PASS  aov / control                                              app=64.54969465648855      independent=64.54969465648855
+PASS  aov / variant_a                                            app=57.95367741935484      independent=57.95367741935484
+PASS  aov / variant_a lift vs control                            app=-0.10218510362032644   independent=-0.10218510362032644
+PASS  aov / variant_b                                            app=66.19132352941176      independent=66.19132352941176
+PASS  aov / variant_b lift vs control                            app=0.025432016087130933   independent=0.025432016087130933
+PASS  aov / variant_c                                            app=60.578735632183914     independent=60.578735632183914
+PASS  aov / variant_c lift vs control                            app=-0.061517859153892664  independent=-0.061517859153892664
+PASS  revenue_per_visitor / control                              app=1.4803939075630252     independent=1.4803939075630252
+PASS  revenue_per_visitor / variant_a                            app=1.9305437352245862     independent=1.9305437352245862
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.3040743584270639     independent=0.3040743584270639
+PASS  revenue_per_visitor / variant_b                            app=1.4338993309971328     independent=1.4338993309971328
+PASS  revenue_per_visitor / variant_b lift vs control            app=-0.03140689537315795   independent=-0.03140689537315795
+PASS  revenue_per_visitor / variant_c                            app=1.4486943375481034     independent=1.4486943375481034
+PASS  revenue_per_visitor / variant_c lift vs control            app=-0.021412929256852065  independent=-0.021412929256852065
+PASS  refund_rate / control                                      app=0.04580152671755725    independent=0.04580152671755725
+PASS  refund_rate / variant_a                                    app=0.05161290322580645    independent=0.05161290322580645
+PASS  refund_rate / variant_a lift vs control                    app=0.12688172043010754    independent=0.12688172043010754
+PASS  refund_rate / variant_b                                    app=0                      independent=0
+PASS  refund_rate / variant_b lift vs control                    app=-1                     independent=-1
+PASS  refund_rate / variant_c                                    app=0.08045977011494253    independent=0.08045977011494253
+PASS  refund_rate / variant_c lift vs control                    app=0.7567049808429118     independent=0.7567049808429118
+PASS  net_revenue / control                                      app=8087.68                independent=8087.68
+PASS  net_revenue / variant_a                                    app=8535.26                independent=8535.26
+PASS  net_revenue / variant_a lift vs control                    app=0.055340963045026496   independent=0.055340963045026496
+PASS  net_revenue / variant_b                                    app=4501.01                independent=4501.01
+PASS  net_revenue / variant_b lift vs control                    app=-0.44347328282028964   independent=-0.44347328282028964
+PASS  net_revenue / variant_c                                    app=4909.75                independent=4909.75
+PASS  net_revenue / variant_c lift vs control                    app=-0.392934685843159     independent=-0.392934685843159
+PASS  net_revenue_per_visitor / control                          app=1.4159103641456583     independent=1.4159103641456583
+PASS  net_revenue_per_visitor / variant_a                        app=1.8343563292499463     independent=1.8343563292499463
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.295531394995313      independent=0.295531394995313
+PASS  net_revenue_per_visitor / variant_b                        app=1.4338993309971328     independent=1.4338993309971328
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.012704876881333416   independent=0.012704876881333416
+PASS  net_revenue_per_visitor / variant_c                        app=1.3495739417262231     independent=1.3495739417262231
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=-0.04685072169767024   independent=-0.04685072169767024
+
+=== demo-data.csv  range: 2026-11-14 .. 2026-11-14 ===
+PASS  variant count                                              app=4                      independent=4
+PASS  visitors / control                                         app=4152                   independent=4152
+PASS  visitors / variant_a                                       app=5391                   independent=5391
+PASS  visitors / variant_a lift vs control                       app=0.2984104046242775     independent=0.2984104046242775
+PASS  visitors / variant_b                                       app=3323                   independent=3323
+PASS  visitors / variant_b lift vs control                       app=-0.19966281310211947   independent=-0.19966281310211947
+PASS  visitors / variant_c                                       app=4432                   independent=4432
+PASS  visitors / variant_c lift vs control                       app=0.0674373795761079     independent=0.0674373795761079
+PASS  orders / control                                           app=93                     independent=93
+PASS  orders / variant_a                                         app=178                    independent=178
+PASS  orders / variant_a lift vs control                         app=0.9139784946236559     independent=0.9139784946236559
+PASS  orders / variant_b                                         app=88                     independent=88
+PASS  orders / variant_b lift vs control                         app=-0.053763440860215055  independent=-0.053763440860215055
+PASS  orders / variant_c                                         app=125                    independent=125
+PASS  orders / variant_c lift vs control                         app=0.34408602150537637    independent=0.34408602150537637
+PASS  conversion_rate / control                                  app=0.022398843930635837   independent=0.022398843930635837
+PASS  conversion_rate / variant_a                                app=0.033017992951214985   independent=0.033017992951214985
+PASS  conversion_rate / variant_a lift vs control                app=0.4740936207897271     independent=0.4740936207897271
+PASS  conversion_rate / variant_a p-value                        app=0.0019605458188036717  independent=0.0019604094885621315
+PASS  conversion_rate / variant_b                                app=0.026482094492928078   independent=0.026482094492928078
+PASS  conversion_rate / variant_b lift vs control                app=0.18229737994233747    independent=0.18229737994233747
+PASS  conversion_rate / variant_b p-value                        app=0.25376326308300357    independent=0.25376315357804824
+PASS  conversion_rate / variant_c                                app=0.028203971119133572   independent=0.028203971119133572
+PASS  conversion_rate / variant_c lift vs control                app=0.25917083964131826    independent=0.25917083964131826
+PASS  conversion_rate / variant_c p-value                        app=0.08755595518679771    independent=0.08755601848897143
+PASS  revenue / control                                          app=5598.75                independent=5598.75
+PASS  revenue / variant_a                                        app=11477.9                independent=11477.9
+PASS  revenue / variant_a lift vs control                        app=1.0500826077249386     independent=1.0500826077249386
+PASS  revenue / variant_b                                        app=6708.35                independent=6708.35
+PASS  revenue / variant_b lift vs control                        app=0.19818709533377993    independent=0.19818709533377993
+PASS  revenue / variant_c                                        app=7271.8                 independent=7271.8
+PASS  revenue / variant_c lift vs control                        app=0.29882563072114315    independent=0.29882563072114315
+PASS  aov / control                                              app=60.20161290322581      independent=60.20161290322581
+PASS  aov / variant_a                                            app=64.48258426966292      independent=64.48258426966292
+PASS  aov / variant_a lift vs control                            app=0.07111057594617577    independent=0.07111057594617577
+PASS  aov / variant_b                                            app=76.23125               independent=76.23125
+PASS  aov / variant_b lift vs control                            app=0.26626590756865376    independent=0.26626590756865376
+PASS  aov / variant_c                                            app=58.1744                independent=58.1744
+PASS  aov / variant_c lift vs control                            app=-0.03367373074346957   independent=-0.03367373074346957
+PASS  revenue_per_visitor / control                              app=1.3484465317919074     independent=1.3484465317919074
+PASS  revenue_per_visitor / variant_a                            app=2.129085512891857      independent=2.129085512891857
+PASS  revenue_per_visitor / variant_a lift vs control            app=0.5789172671626686     independent=0.5789172671626686
+PASS  revenue_per_visitor / variant_b                            app=2.0187631658140237     independent=2.0187631658140237
+PASS  revenue_per_visitor / variant_b lift vs control            app=0.4971028648287255     independent=0.4971028648287255
+PASS  revenue_per_visitor / variant_c                            app=1.6407490974729242     independent=1.6407490974729242
+PASS  revenue_per_visitor / variant_c lift vs control            app=0.21676985982720814    independent=0.21676985982720814
+PASS  refund_rate / control                                      app=0.03225806451612903    independent=0.03225806451612903
+PASS  refund_rate / variant_a                                    app=0.0449438202247191     independent=0.0449438202247191
+PASS  refund_rate / variant_a lift vs control                    app=0.39325842696629215    independent=0.39325842696629215
+PASS  refund_rate / variant_b                                    app=0.03409090909090909    independent=0.03409090909090909
+PASS  refund_rate / variant_b lift vs control                    app=0.05681818181818177    independent=0.05681818181818177
+PASS  refund_rate / variant_c                                    app=0.048                  independent=0.048
+PASS  refund_rate / variant_c lift vs control                    app=0.48800000000000004    independent=0.48800000000000004
+PASS  net_revenue / control                                      app=5440.48                independent=5440.48
+PASS  net_revenue / variant_a                                    app=11037.06               independent=11037.06
+PASS  net_revenue / variant_a lift vs control                    app=1.0286923212657708     independent=1.0286923212657708
+PASS  net_revenue / variant_b                                    app=6510.3                 independent=6510.3
+PASS  net_revenue / variant_b lift vs control                    app=0.1966407375819782     independent=0.1966407375819782
+PASS  net_revenue / variant_c                                    app=6938.7                 independent=6938.7
+PASS  net_revenue / variant_c lift vs control                    app=0.27538378966561783    independent=0.27538378966561783
+PASS  net_revenue_per_visitor / control                          app=1.3103275529865124     independent=1.3103275529865124
+PASS  net_revenue_per_visitor / variant_a                        app=2.047312186978297      independent=2.047312186978297
+PASS  net_revenue_per_visitor / variant_a lift vs control        app=0.5624430565563866     independent=0.5624430565563866
+PASS  net_revenue_per_visitor / variant_b                        app=1.9591634065603372     independent=1.9591634065603372
+PASS  net_revenue_per_visitor / variant_b lift vs control        app=0.4951707320013162     independent=0.4951707320013162
+PASS  net_revenue_per_visitor / variant_c                        app=1.565591155234657      independent=1.565591155234657
+PASS  net_revenue_per_visitor / variant_c lift vs control        app=0.19480900150984784    independent=0.19480900150984784
+
+ALL PASS: 1139 passed, 0 failed

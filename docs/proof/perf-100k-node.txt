@@ -1,0 +1,24 @@
+--- run 1 (5.4 MB) ---
+parse + validate (once per file)             880.3 ms
+variant order + date list                    26.2 ms
+daily totals for trend chart                 38.5 ms
+aggregate (full range)                       16.4 ms
+aggregate (date filter change)               9.5 ms
+computeTable (baseline change)               2.7 ms
+rows used 1,00,000, dropped 0, variants 5, dates 20000
+--- run 2 (5.4 MB) ---
+parse + validate (once per file)             949.7 ms
+variant order + date list                    33.4 ms
+daily totals for trend chart                 41.8 ms
+aggregate (full range)                       11.5 ms
+aggregate (date filter change)               7.6 ms
+computeTable (baseline change)               0.5 ms
+rows used 1,00,000, dropped 0, variants 5, dates 20000
+--- run 3 (5.4 MB) ---
+parse + validate (once per file)             905.0 ms
+variant order + date list                    22.0 ms
+daily totals for trend chart                 55.0 ms
+aggregate (full range)                       11.0 ms
+aggregate (date filter change)               7.7 ms
+computeTable (baseline change)               0.3 ms
+rows used 1,00,000, dropped 0, variants 5, dates 20000

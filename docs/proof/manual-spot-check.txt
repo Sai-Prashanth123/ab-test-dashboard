@@ -1,0 +1,15 @@
+Manual spot check: raw CSV summed with PowerShell Import-Csv + Measure-Object (no project code),
+compared with what the running dashboard shows (full date range, baseline = control).
+
+Cell                                   Spreadsheet calculation                         Result    Dashboard   Match
+variant_b / Average order value        103,301.74 / 1,421                              72.6965   $72.70      PASS
+variant_c / Refund rate                88 / 1,347                                      6.53%     6.53%       PASS
+variant_a / Net revenue per visitor    (108,487.12 - 4,317.58) / 60,379                1.7253    $1.73       PASS
+variant_a / Conversion-rate lift       (3.0060% - 2.5113%) / 2.5113%                   +19.70%   +19.7%      PASS
+
+Also checked by hand in the browser:
+- samples/single-variant.csv: CR 116/2,200 = 5.27%, RPV 9,100/2,200 = $4.14, net 9,100 - 650 = $8,450   PASS
+- samples/malformed.csv: control keeps lines 2, 11, 12 -> 3,000 visitors, 150 orders = 5.00%;
+  net 12,000 - 800 = $11,200; z-test 150/3000 vs 120/2000 -> z = 1.533, p = 0.125                   PASS
+- demo-data.csv, range 2026-11-07..2026-11-07: control revenue $5,111.82 and variant_c (0 orders)
+  AOV shows "—", identical to scripts/verify.ts output for that range                                PASS

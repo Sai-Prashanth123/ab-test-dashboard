@@ -1,0 +1,13 @@
+date,variant,visitors,orders,revenue,refunds,refund_amount,campaign
+2026-11-01,Control,1000,50,4000,5,400,spring
+2026-11-01,variant_a ,1000,60,4500,2,150,spring
+2026-11-02,control,abc,50,4000,5,400,spring
+2026-11-02,variant_a,1000,-3,4500,2,150,spring
+2026-11-03,control,40,50,4000,5,400,spring
+2026-11-03,variant_a,1000,60,4500,90,150,spring
+2026-11-31,control,1000,50,4000,5,400,spring
+2026-11-04,,1000,50,4000,5,400,spring
+2026-11-04,variant_a,1000,60,,2,150,spring
+2026-11-05,control,1000,50,4000,,,spring
+2026-11-05,CONTROL,1000,50,4000,5,400,spring
+2026-11-05,variant_a,1000,60,4500,2,150,spring

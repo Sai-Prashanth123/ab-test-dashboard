@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A/B test results dashboard: every variant side by side with lift and significance." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23245bdb'/></svg>" />
+    <!-- Start downloading the default data file in parallel with the JS (keep in sync with src/config.ts). -->
+    <link rel="preload" href="/demo-data.csv" as="fetch" type="text/csv" crossorigin="anonymous" />
+    <title>A/B Test Results Dashboard</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

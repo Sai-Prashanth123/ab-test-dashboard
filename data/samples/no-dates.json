@@ -1,0 +1,5 @@
+[
+  { "variant": "control", "visitors": 1000, "orders": 50, "revenue": 4000 },
+  { "variant": "variant_a", "visitors": 1000, "orders": 60, "revenue": 4500 },
+  { "variant": "variant_b", "visitors": 0, "orders": 0, "revenue": 0 }
+]
