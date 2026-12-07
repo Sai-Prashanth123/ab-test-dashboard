@@ -2,8 +2,8 @@
 
 Every page variant side by side across the required metrics, with lift vs a chosen baseline, a significance test on conversion rate, and a validation report for the input file. Built with Vite + React + TypeScript and plain CSS. The only runtime dependencies are `react` and `react-dom`.
 
-- **Live:** __LIVE_URL__
-- **Repo:** __REPO_URL__
+- **Live:** https://ab-test-results-dashboard.vercel.app
+- **Repo:** https://github.com/Sai-Prashanth123/ab-test-dashboard
 
 > **DEMO DATA.** No real sample file was provided, so the dashboard runs on a seeded, generated data set (`data/demo-data.csv`) and shows a **DEMO DATA** badge. See [When the real data arrives](#when-the-real-data-arrives).
 
@@ -181,10 +181,10 @@ Edge-case files were also checked by hand in the browser (single-variant and mal
 
 | run | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|
-| deployed (Vercel) | __LH_LIVE_PERF__ | __LH_LIVE_A11Y__ | __LH_LIVE_BP__ | __LH_LIVE_SEO__ |
+| **deployed (Vercel), 3 runs** | **94** / 97 / 87 (median 94) | 100 | 100 | 100 |
 | local `vite preview` (3 runs) | 88 / 97 / 98 | 100 | 100 | 100 |
 
-Reports: __LH_LIVE_LINK__ · [docs/proof/lighthouse-local.report.html](docs/proof/lighthouse-local.report.html) (first local run, before the heading/robots fixes)
+Live run: FCP 0.9 s, LCP 1.3 s, CLS 0, TBT 210–530 ms (the variation between runs is CPU-bound blocking time on the test machine). Reports: [docs/proof/lighthouse-live.report.html](docs/proof/lighthouse-live.report.html) (median run) · [docs/proof/lighthouse-local.report.html](docs/proof/lighthouse-local.report.html) (first local run, before the heading/robots fixes)
 
 ## Performance
 
@@ -232,7 +232,7 @@ All taken from the production build with [scripts/screenshots.mjs](scripts/scree
 | **JSON without dates, a variant with 0 visitors, no refund columns** | **Mobile (390 px): the table scrolls, the page doesn't** |
 | ![](docs/screenshots/08-no-dates-and-zero-visitors.png) | ![](docs/screenshots/09-mobile.png) |
 
-Open any state on the live site: `/?file=samples/malformed.csv`, `samples/single-variant.csv`, `samples/missing-columns.csv`, `samples/no-dates.json`, `does-not-exist.csv`.
+Open any state on the live site: [malformed rows](https://ab-test-results-dashboard.vercel.app/?file=samples/malformed.csv) · [single variant](https://ab-test-results-dashboard.vercel.app/?file=samples/single-variant.csv) · [missing columns](https://ab-test-results-dashboard.vercel.app/?file=samples/missing-columns.csv) · [no dates / zero visitors](https://ab-test-results-dashboard.vercel.app/?file=samples/no-dates.json) · [missing file](https://ab-test-results-dashboard.vercel.app/?file=does-not-exist.csv)
 
 ## Assumptions
 

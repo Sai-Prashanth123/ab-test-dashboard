@@ -7,3 +7,5 @@ lighthouse-*.json
 tsconfig.tsbuildinfo
 .perf
 .claude
+
+.vercel
